@@ -36,7 +36,11 @@ export default defineConfig({
       },
       workbox: {
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
-        globPatterns: ['**/*.{js,css,html,ico,png,jpg,svg,woff2,sty}']
+        globPatterns: ['**/*.{js,css,html,ico,png,jpg,svg,woff2,sty}'],
+        globIgnores: ['huong-dan/**'],
+        // Multi-Page App (MPA): never fallback sub-app navigations (e.g. arena.html?mode=3d, exam.html?code=..., huong-dan/*.html) to index.html
+        navigateFallback: null,
+        ignoreURLParametersMatching: [/.*/]
       }
     })
   ],

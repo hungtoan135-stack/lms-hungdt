@@ -497,7 +497,15 @@ export const SubAppGuideModal: React.FC<SubAppGuideModalProps> = ({ open, initia
           <span className="text-slate-500">
             Mẹo nhanh: Nhấn phím <kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-800 border dark:border-slate-700 font-mono">F1</kbd> ở bất kỳ phân hệ nào để mở bảng Hướng dẫn này.
           </span>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="./huong-dan/00_Bo_Tai_Lieu_Quy_Trinh_EDUMATH_TBS.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold"
+            >
+              <BookOpen className="w-3.5 h-3.5" /> Bộ 4 Quy Trình Chuẩn (In A4 / Word)
+            </a>
             <a
               href="./library.html?tab=guide"
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold"
