@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "title": "ĐỀ MINH HỌA TƯƠNG TÁC TOÁN 12 — KHẢO SÁT HÀM SỐ & HÌNH OXYZ",
+    "grade": "12",
+    "author": "Math - IT DTH"
+  },
+  "matrixData": [
+    { "topic": "Ứng dụng đạo hàm khảo sát hàm số", "nb": 1, "th": 1, "vd": 1, "r1": 1, "r2": 1, "r3": 1 },
+    { "topic": "Vectơ và hệ tọa độ trong không gian", "nb": 0, "th": 1, "vd": 0, "r1": 1, "r2": 0, "r3": 0 }
+  ],
+  "specData": [
+    { "topic": "Ứng dụng đạo hàm khảo sát hàm số", "level": "Thông hiểu", "reqSkill": "Biện luận số nghiệm phương trình bằng đồ thị", "questions": "Câu 1 (Phần I)" },
+    { "topic": "Vectơ và hệ tọa độ trong không gian", "level": "Thông hiểu", "reqSkill": "Áp dụng quy tắc ba điểm và quy tắc hình hộp", "questions": "Câu 2 (Phần I)" },
+    { "topic": "Ứng dụng đạo hàm khảo sát hàm số", "level": "Vận dụng", "reqSkill": "Đọc bảng biến thiên suy ra cực trị, tiệm cận và đơn điệu", "questions": "Câu 1 (Phần II)" },
+    { "topic": "Ứng dụng đạo hàm khảo sát hàm số", "level": "Vận dụng cao", "reqSkill": "Giải bài toán tối ưu hóa thể tích/diện tích thực tế", "questions": "Câu 1 (Phần III)" }
+  ],
+  "round1": [
+    {
+      "id": 1,
+      "idCode": "[2D1H5-1]",
+      "text": "Cho hàm số $y = x^3 - 3x$. Số giao điểm của đồ thị hàm số với đường thẳng $y = m$ khi $m = 1$ là",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $2$",
+        "D. $3$"
+      ],
+      "answer": "D. $3$",
+      "points": 0.25,
+      "topic": "Ứng dụng đạo hàm khảo sát hàm số",
+      "level": "Thông hiểu",
+      "reqSkill": "Biện luận số giao điểm của đồ thị với đường thẳng nằm ngang",
+      "hints": [
+        "Tính đạo hàm $y'$ để tìm giá trị cực đại và cực tiểu của hàm số $y = x^3 - 3x$.",
+        "Kéo thanh trượt tham số $m$ trên đồ thị tương tác đến $m = 1$ để đếm số giao điểm."
+      ],
+      "plot": {
+        "xmin": -2.6, "xmax": 2.6, "ymin": -4, "ymax": 4, "ux": 0.78, "uy": 0.48,
+        "slider": { "lab": "Tham số <i>m</i>", "min": -3, "max": 3, "st": 0.5, "v0": 1, "show": "m = {v}" },
+        "trace": { "expr": "x*x*x - 3*x", "a": -2.2, "b": 2.2, "x": "x", "y": "y" },
+        "fns": [
+          { "expr": "x*x*x - 3*x", "col": "B", "w": 2.2 }
+        ],
+        "lines": [
+          { "pts": [[-2.6, "v"], [2.6, "v"]], "col": "R", "dash": true }
+        ],
+        "pts": [
+          { "x": -1, "y": 2, "lab": "\\text{CĐ}(-1;2)", "ang": 90, "col": "G", "hi": true, "step": 1 },
+          { "x": 1, "y": -2, "lab": "\\text{CT}(1;-2)", "ang": -90, "col": "G", "hi": true, "step": 1 }
+        ],
+        "ticks": {
+          "x": [-1, 1],
+          "y": [-2, 2]
+        },
+        "steps": [
+          { "t": "Tìm cực trị: $y'=3x^2-3=0 \\Leftrightarrow x=\\pm 1$", "d": "Đồ thị đạt cực đại tại $(-1;2)$ và cực tiểu tại $(1;-2)$." }
+        ],
+        "readout": [
+          { "text": "Khi $-2 < m < 2$, đường thẳng $y=m$ cắt đồ thị tại $3$ điểm phân biệt." }
+        ]
+      },
+      "explanation": "Bước 1: Ta có $y' = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$.\nBước 2: Giá trị cực đại $y_{\\text{CĐ}} = y(-1) = 2$, giá trị cực tiểu $y_{\\text{CT}} = y(1) = -2$.\nBước 3: Vì $-2 < 1 < 2$ nên đường thẳng $y = 1$ cắt đồ thị hàm số tại $3$ điểm phân biệt. Chọn đáp án D."
+    },
+    {
+      "id": 2,
+      "idCode": "[2H2H1-1]",
+      "text": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, đáy $ABC$ là tam giác vuông tại $B$. Vectơ nào sau đây bằng $\\overrightarrow{AC}$?",
+      "options": [
+        "A. $\\overrightarrow{CA}$",
+        "B. $\\overrightarrow{AB} + \\overrightarrow{BC}$",
+        "C. $\\overrightarrow{BA} - \\overrightarrow{BC}$",
+        "D. $\\overrightarrow{SA} + \\overrightarrow{SC}$"
+      ],
+      "answer": "B. $\\overrightarrow{AB} + \\overrightarrow{BC}$",
+      "points": 0.25,
+      "topic": "Vectơ và hệ tọa độ trong không gian",
+      "level": "Nhận biết",
+      "reqSkill": "Vận dụng quy tắc ba điểm cho phép cộng vectơ trong không gian",
+      "hints": [
+        "Nhớ lại quy tắc ba điểm đối với phép cộng hai vectơ liên tiếp $\\overrightarrow{AB} + \\overrightarrow{BC}$.",
+        "Kéo xoay hình chóp 3D và bấm 'Bước tiếp' để quan sát các vectơ trên mặt đáy $(ABC)$."
+      ],
+      "solid": {
+        "P": { "A": [0, 0, 0], "B": [3.2, -2, 0], "C": [4.4, 0, 0], "S": [0, 0, 3] },
+        "faces": { "bot": ["A", "B", "C"], "sab": ["S", "A", "B"], "sbc": ["S", "B", "C"], "sac": ["S", "A", "C"] },
+        "oblique": { "x": [1, 0], "y": [0.55, 0.45], "z": [0, 1] },
+        "fills": [
+          { "pts": ["A", "B", "C"], "col": "X", "op": 0.14 }
+        ],
+        "segs": [
+          { "a": "A", "b": "B", "f": ["bot", "sab"] },
+          { "a": "B", "b": "C", "f": ["bot", "sbc"] },
+          { "a": "A", "b": "C", "f": ["bot", "sac"] },
+          { "a": "S", "b": "A", "f": ["sab", "sac"] },
+          { "a": "S", "b": "B", "f": ["sab", "sbc"] },
+          { "a": "S", "b": "C", "f": ["sbc", "sac"] },
+          { "a": "A", "b": "B", "f": ["bot", "sab"], "col": "B", "w": 2.4, "arrow": true, "step": 1 },
+          { "a": "B", "b": "C", "f": ["bot", "sbc"], "col": "G", "w": 2.4, "arrow": true, "step": 1 },
+          { "a": "A", "b": "C", "f": ["bot", "sac"], "col": "R", "w": 2.6, "arrow": true, "step": 2 }
+        ],
+        "pts": [ { "n": "A" }, { "n": "B" }, { "n": "C" }, { "n": "S" } ],
+        "labs": [
+          { "n": "A", "t": "A", "ang": 180 },
+          { "n": "B", "t": "B", "ang": -90 },
+          { "n": "C", "t": "C", "ang": 0 },
+          { "n": "S", "t": "S", "ang": 90 }
+        ],
+        "steps": [
+          { "t": "Dựng $\\overrightarrow{AB}$ (xanh dương) và $\\overrightarrow{BC}$ (xanh lục)", "d": "Kéo hình để xoay quan sát trực quan mặt đáy $(ABC)$." },
+          { "t": "Quy tắc ba điểm: $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$", "d": "Vectơ tổng màu đỏ chính là $\\overrightarrow{AC}$." }
+        ]
+      },
+      "explanation": "Theo quy tắc ba điểm đối với phép cộng vectơ trong không gian, với ba điểm $A, B, C$ bất kì ta có $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.\nPhương án nhiễu C sai vì $\\overrightarrow{BA} - \\overrightarrow{BC} = \\overrightarrow{CA} = -\\overrightarrow{AC}$. Chọn đáp án B."
+    }
+  ],
+  "round2": [
+    {
+      "id": 1,
+      "idCode": "[2D1V2-1]",
+      "text": "Cho hàm số $y = f(x)$ xác định trên $\\mathbb{R} \\setminus \\{0\\}$ có bảng biến thiên như sau:\n\n\\begin{tkztab}\\tkzTabInit[lgt=1.2,espcl=2,deltacl=0.6]{$x$/0.7,$y'$/0.7,$y$/2.2}{$-\\infty$,$-1$,$0$,$1$,$+\\infty$}\\tkzTabLine{,-,0,+,d,-,0,+,}\\tkzTabVar{+/$+\\infty$,-/$2$,+D+/$+\\infty$/$+\\infty$,-/$2$,+/$+\\infty$}\\end{tkztab}\n\nXét tính đúng sai của các khẳng định sau:",
+      "statements": [
+        { "label": "a", "text": "Đường thẳng $x = 0$ là tiệm cận đứng của đồ thị hàm số.", "isTrue": true, "points": 0.1 },
+        { "label": "b", "text": "Hàm số đồng biến trên khoảng $(-1; 1)$.", "isTrue": false, "points": 0.25 },
+        { "label": "c", "text": "Hàm số có đúng hai điểm cực tiểu là $x = -1$ và $x = 1$.", "isTrue": true, "points": 0.5 },
+        { "label": "d", "text": "Phương trình $f(x) = 3$ có đúng $4$ nghiệm thực phân biệt.", "isTrue": true, "points": 1.0 }
+      ],
+      "hints": [
+        "Quan sát ký hiệu vạch kép tại $x = 0$ và dấu của $y'$ trên từng khoảng.",
+        "Với ý d), kẻ đường thẳng nằm ngang $y = 3$ cắt các nhánh của bảng biến thiên (chú ý $3 > 2$)."
+      ],
+      "topic": "Ứng dụng đạo hàm khảo sát hàm số",
+      "level": "Vận dụng",
+      "reqSkill": "Đọc và phân tích toàn diện bảng biến thiên hàm số",
+      "explanation": "Ý a) Đúng vì tại $x = 0$, giới hạn trái và phải đều tiến tới $+\\infty$ nên $x = 0$ là tiệm cận đứng.\n\nÝ b) Sai vì hàm số không xác định tại $x = 0 \\in (-1; 1)$ và nghịch biến trên $(0; 1)$.\n\nÝ c) Đúng vì $y'$ đổi dấu từ $-$ sang $+$ khi qua $x = -1$ và $x = 1$.\n\nÝ d) Đúng vì trên cả $4$ nhánh đơn điệu đều biến thiên giữa $2$ và $+\\infty$, nên đường thẳng $y = 3 > 2$ cắt mỗi nhánh tại $1$ điểm, tổng cộng $4$ nghiệm phân biệt."
+    }
+  ],
+  "round3": [
+    {
+      "id": 1,
+      "idCode": "[2D1C4-2]",
+      "text": "Một công ty muốn sản xuất vỏ lon nước ngọt dạng hình trụ kín hai đáy có thể tích $V = 330\\text{ cm}^3$ (như hình minh họa). Để tiết kiệm vật liệu làm vỏ lon nhất (diện tích toàn phần nhỏ nhất), bán kính đáy $r$ của lon nước ngọt bằng bao nhiêu centimet? (Làm tròn kết quả đến hàng phần trăm).",
+      "image": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" role=\"img\" aria-label=\"Vỏ lon nước ngọt hình trụ\"><defs><linearGradient id=\"canGrad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#e53935\"/><stop offset=\"50%\" stop-color=\"#ff6f60\"/><stop offset=\"100%\" stop-color=\"#b71c1c\"/></linearGradient></defs><rect x=\"30\" y=\"200\" width=\"360\" height=\"36\" rx=\"8\" fill=\"#e2e8f0\" opacity=\"0.8\"/><ellipse cx=\"210\" cy=\"204\" rx=\"50\" ry=\"14\" fill=\"#000\" opacity=\"0.12\"/><path d=\"M 164 56 L 164 198 A 46 14 0 0 0 256 198 L 256 56 Z\" fill=\"url(#canGrad)\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"164\" y=\"115\" width=\"92\" height=\"24\" fill=\"#fff\" opacity=\"0.26\"/><text x=\"210\" y=\"132\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#fff\">330 cm³</text><ellipse cx=\"210\" cy=\"56\" rx=\"46\" ry=\"14\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.6\"/><line x1=\"210\" y1=\"56\" x2=\"256\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"56\" r=\"3\" fill=\"#0f172a\"/><text x=\"233\" y=\"46\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">r</text><line x1=\"256\" y1=\"56\" x2=\"276\" y2=\"56\" stroke=\"#334155\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><line x1=\"256\" y1=\"198\" x2=\"276\" y2=\"198\" stroke=\"#334155\" stroke-width=\"1\" stroke-dasharray=\"3 2\"/><line x1=\"272\" y1=\"56\" x2=\"272\" y2=\"198\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"288\" y=\"132\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\">h</text></svg>",
+      "alt": "Minh họa vỏ lon nước ngọt hình trụ bán kính đáy r, chiều cao h, thể tích 330 cm³",
+      "answer": "3.74",
+      "points": 0.5,
+      "topic": "Ứng dụng đạo hàm khảo sát hàm số",
+      "level": "Vận dụng cao",
+      "reqSkill": "Mô hình hóa và giải bài toán tối ưu diện tích toàn phần hình trụ",
+      "hints": [
+        "Từ thể tích hình trụ $V = \\pi r^2 h = 330$, hãy biểu diễn chiều cao $h$ theo $r$.",
+        "Viết công thức diện tích toàn phần $S_{tp}(r) = 2\\pi r^2 + 2\\pi rh = 2\\pi r^2 + \\frac{660}{r}$ với $r > 0$, rồi tìm giá trị nhỏ nhất bằng đạo hàm."
+      ],
+      "explanation": "Bước 1: Ta có $V = \\pi r^2 h = 330 \\Rightarrow h = \\frac{330}{\\pi r^2}$.\nBước 2: Diện tích toàn phần vỏ lon là $S(r) = 2\\pi r^2 + 2\\pi r h = 2\\pi r^2 + \\frac{660}{r}$ với $r > 0$.\nBước 3: Đạo hàm $S'(r) = 4\\pi r - \\frac{660}{r^2} = 0 \\Leftrightarrow r^3 = \\frac{165}{\\pi} \\Rightarrow r = \\sqrt[3]{\\frac{165}{\\pi}} \\approx 3{,}74\\text{ cm}$."
+    }
+  ]
+}

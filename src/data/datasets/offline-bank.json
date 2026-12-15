@@ -1,0 +1,2648 @@
+{
+  "exportedAt": "2026-11-05T10:15:47.203476",
+  "questions": [
+    {
+      "Id": "HT121",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm của hàm số $f(x) = x^3$.",
+      "Options": {
+        "A": "$\\int f(x)dx = 3x^2 + C$",
+        "B": "$\\int f(x)dx = \\frac{1}{4}x^4 + C$",
+        "C": "$\\int f(x)dx = x^4 + C$",
+        "D": "$\\int f(x)dx = \\frac{1}{3}x^4 + C$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Sử dụng công thức nguyên hàm cơ bản: $\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$. Với $n=3$, ta có $\\int x^3 dx = \\frac{x^4}{4} + C$."
+    },
+    {
+      "Id": "HT122",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Hàm số nào sau đây là một nguyên hàm của hàm số $f(x) = \\cos x$?",
+      "Options": {
+        "A": "$F(x) = -\\sin x$",
+        "B": "$F(x) = \\sin x$",
+        "C": "$F(x) = \\cos x$",
+        "D": "$F(x) = -\\cos x$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Theo bảng nguyên hàm các hàm số lượng giác cơ bản: $\\int \\cos x dx = \\sin x + C$."
+    },
+    {
+      "Id": "HT123",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm của hàm số $f(x) = e^x$.",
+      "Options": {
+        "A": "$\\int e^x dx = e^x + C$",
+        "B": "$\\int e^x dx = -e^x + C$",
+        "C": "$\\int e^x dx = xe^{x-1} + C$",
+        "D": "$\\int e^x dx = \\frac{e^{x+1}}{x+1} + C$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Nguyên hàm của hàm số mũ cơ bản: $\\int e^x dx = e^x + C$."
+    },
+    {
+      "Id": "HT124",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm của hàm số $f(x) = \\frac{1}{2x+1}$.",
+      "Options": {
+        "A": "$\\int f(x)dx = \\ln |2x+1| + C$",
+        "B": "$\\int f(x)dx = \\frac{1}{2}\\ln |2x+1| + C$",
+        "C": "$\\int f(x)dx = 2\\ln |2x+1| + C$",
+        "D": "$\\int f(x)dx = -\\frac{2}{(2x+1)^2} + C$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Sử dụng công thức mở rộng $\\int \\frac{1}{ax+b} dx = \\frac{1}{a}\\ln |ax+b| + C$. Ở đây $a=2, b=1$."
+    },
+    {
+      "Id": "HT125",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hai hàm số $f(x), g(x)$ liên tục trên $K$. Mệnh đề nào sau đây sai?",
+      "Options": {
+        "A": "$\\int [f(x) + g(x)]dx = \\int f(x)dx + \\int g(x)dx$",
+        "B": "$\\int [f(x) - g(x)]dx = \\int f(x)dx - \\int g(x)dx$",
+        "C": "$\\int f(x)g(x)dx = \\int f(x)dx . \\int g(x)dx$",
+        "D": "$\\int kf(x)dx = k\\int f(x)dx$ (với $k \\neq 0$)"
+      },
+      "CorrectAnswer": "C",
+      "Explain": "Nguyên hàm của một tích không bằng tích các nguyên hàm."
+    },
+    {
+      "Id": "HT126",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm $F(x)$ của hàm số $f(x) = 3x^2 + 1$ thỏa mãn $F(1) = 2$.",
+      "Options": {
+        "A": "$F(x) = x^3 + x$",
+        "B": "$F(x) = x^3 + x + 2$",
+        "C": "$F(x) = x^3 + x - 2$",
+        "D": "$F(x) = 3x^3 + x - 2$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$F(x) = \\int (3x^2 + 1)dx = x^3 + x + C$. Thay $x=1$ vào $F(1) = 1^3 + 1 + C = 2 \\Rightarrow C = 0$. Vậy $F(x) = x^3 + x$."
+    },
+    {
+      "Id": "HT127",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tính nguyên hàm $I = \\int \\sin(3x) dx$.",
+      "Options": {
+        "A": "$I = 3\\cos(3x) + C$",
+        "B": "$I = -3\\cos(3x) + C$",
+        "C": "$I = \\frac{1}{3}\\cos(3x) + C$",
+        "D": "$I = -\\frac{1}{3}\\cos(3x) + C$"
+      },
+      "CorrectAnswer": "D",
+      "Explain": "Áp dụng công thức $\\int \\sin(ax+b) dx = -\\frac{1}{a}\\cos(ax+b) + C$."
+    },
+    {
+      "Id": "HT128",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm của hàm số $f(x) = 2^x$.",
+      "Options": {
+        "A": "$\\int 2^x dx = 2^x \\ln 2 + C$",
+        "B": "$\\int 2^x dx = \\frac{2^x}{\\ln 2} + C$",
+        "C": "$\\int 2^x dx = \\frac{2^{x+1}}{x+1} + C$",
+        "D": "$\\int 2^x dx = 2^x + C$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Sử dụng công thức nguyên hàm hàm mũ: $\\int a^x dx = \\frac{a^x}{\\ln a} + C$."
+    },
+    {
+      "Id": "HT129",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho $F(x)$ là một nguyên hàm của hàm số $f(x) = x e^{x^2}$. Tìm $F(x)$.",
+      "Options": {
+        "A": "$F(x) = e^{x^2} + C$",
+        "B": "$F(x) = \\frac{1}{2} e^{x^2} + C$",
+        "C": "$F(x) = x^2 e^{x^2} + C$",
+        "D": "$F(x) = 2 e^{x^2} + C$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Đặt $t = x^2 \\Rightarrow dt = 2xdx \\Rightarrow xdx = \\frac{1}{2}dt$. Khi đó $\\int x e^{x^2} dx = \\int e^t \\frac{1}{2} dt = \\frac{1}{2} e^t + C = \\frac{1}{2} e^{x^2} + C$."
+    },
+    {
+      "Id": "HT1210",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm của hàm số $f(x) = x \\cos x$.",
+      "Options": {
+        "A": "$x \\sin x + \\cos x + C$",
+        "B": "$x \\sin x - \\cos x + C$",
+        "C": "$-x \\sin x + \\cos x + C$",
+        "D": "$\\frac{1}{2}x^2 \\sin x + C$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng nguyên hàm từng phần: $u = x, dv = \\cos x dx \\Rightarrow du = dx, v = \\sin x$. $\\int x \\cos x dx = x \\sin x - \\int \\sin x dx = x \\sin x + \\cos x + C$."
+    },
+    {
+      "Id": "HT1211",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = 4x^3 - 2x$. Xét tính đúng sai của các khẳng định sau về nguyên hàm của $f(x)$:",
+      "Options": {
+        "a": "Hàm số $F(x) = x^4 - x^2 + 5$ là một nguyên hàm của $f(x)$.",
+        "b": "Nếu $G(x)$ là một nguyên hàm của $f(x)$ thì $G'(x) = 12x^2 - 2$.",
+        "c": "Tập hợp tất cả các nguyên hàm của $f(x)$ là $x^4 - x^2 + C$.",
+        "d": "Nguyên hàm $F(x)$ đi qua điểm $M(0; 1)$ là $F(x) = x^4 - x^2 + 1$."
+      },
+      "CorrectAnswer": "DSDD",
+      "Explain": "a) Đúng vì $(x^4 - x^2 + 5)' = 4x^3 - 2x = f(x)$. b) Sai vì $G'(x) = f(x) = 4x^3 - 2x$ (không phải $f'(x) = 12x^2 - 2$). c) Đúng theo định nghĩa họ nguyên hàm. d) Đúng vì $F(x) = x^4 - x^2 + 1$ là nguyên hàm của $f(x)$ và $F(0) = 1$."
+    },
+    {
+      "Id": "HT1212",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Xét các khẳng định sau về nguyên hàm trên khoảng $(0; +\\infty)$:",
+      "Options": {
+        "a": "$\\int \\frac{1}{x} dx = \\ln x + C$.",
+        "b": "Nguyên hàm của hàm số $f(x) = \\frac{1}{\\sqrt{x}}$ là $F(x) = \\sqrt{x} + C$.",
+        "c": "$\\int (x + \\frac{1}{x}) dx = \\frac{x^2}{2} + \\ln |x| + C$.",
+        "d": "Nếu $F(x)$ là một nguyên hàm của $f(x) = \\frac{1}{x^2}$ và $F(1) = 2$ thì $F(x) = -\\frac{1}{x} + 3$."
+      },
+      "CorrectAnswer": "DSDD",
+      "Explain": "a) Đúng trên $(0; +\\infty)$ vì $|x| = x$. b) Sai vì $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$, nguyên hàm đúng phải là $2\\sqrt{x} + C$. c) Đúng theo tính chất tuyến tính của nguyên hàm. d) Đúng vì $\\int \\frac{1}{x^2} dx = -\\frac{1}{x} + C$ và $F(1) = -1 + C = 2 \\Rightarrow C = 3$."
+    },
+    {
+      "Id": "HT1213",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = 3x^2 + 2x$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(1) = 3$. Tính giá trị của $F(2)$.",
+      "CorrectAnswer": "13",
+      "Explain": "Ta có $F(x) = \\int (3x^2 + 2x)dx = x^3 + x^2 + C$. Vì $F(1) = 3$ nên $1^3 + 1^2 + C = 3 \\Rightarrow 2 + C = 3 \\Rightarrow C = 1$. Vậy $F(x) = x^3 + x^2 + 1$. Khi đó $F(2) = 2^3 + 2^2 + 1 = 8 + 4 + 1 = 13$."
+    },
+    {
+      "Id": "HT127044",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Họ tất cả các nguyên hàm của hàm số $f(x) = x^3$ là",
+      "Options": {
+        "A": "$F(x) = 3x^2 + C$",
+        "B": "$F(x) = \\frac{x^4}{4} + C$",
+        "C": "$F(x) = x^4 + C$",
+        "D": "$F(x) = \\frac{x^4}{3} + C$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Sử dụng công thức nguyên hàm cơ bản: $\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$. Với $n=3$, ta có $\\int x^3 dx = \\frac{x^4}{4} + C$."
+    },
+    {
+      "Id": "HT127045",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Nguyên hàm của hàm số $f(x) = \\cos x$ là",
+      "Options": {
+        "A": "$F(x) = \\sin x + C$",
+        "B": "$F(x) = -\\sin x + C$",
+        "C": "$F(x) = \\cos x + C$",
+        "D": "$F(x) = \\frac{1}{2}\\cos^2 x + C$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Theo bảng nguyên hàm các hàm số lượng giác cơ bản: $\\int \\cos x dx = \\sin x + C$."
+    },
+    {
+      "Id": "HT127046",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Họ nguyên hàm của hàm số $f(x) = e^x$ là",
+      "Options": {
+        "A": "$F(x) = e^x + C$",
+        "B": "$F(x) = -e^x + C$",
+        "C": "$F(x) = xe^x + C$",
+        "D": "$F(x) = \\frac{e^{x+1}}{x+1} + C$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Nguyên hàm của hàm số mũ cơ bản: $\\int e^x dx = e^x + C$."
+    },
+    {
+      "Id": "HT127047",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm của hàm số $f(x) = 2x + 1$.",
+      "Options": {
+        "A": "$F(x) = x^2 + x + C$",
+        "B": "$F(x) = 2x^2 + x + C$",
+        "C": "$F(x) = x^2 + C$",
+        "D": "$F(x) = 2 + C$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Ta có $\\int (2x + 1) dx = 2 \\int x dx + \\int 1 dx = 2 \\cdot \\frac{x^2}{2} + x + C = x^2 + x + C$."
+    },
+    {
+      "Id": "HT127048",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Nguyên hàm của hàm số $f(x) = \\frac{1}{x+1}$ trên khoảng $(-1; +\\infty)$ là",
+      "Options": {
+        "A": "$F(x) = \\ln(x+1) + C$",
+        "B": "$F(x) = \\frac{-1}{(x+1)^2} + C$",
+        "C": "$F(x) = \\ln|x| + 1 + C$",
+        "D": "$F(x) = e^{x+1} + C$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng công thức $\\int \\frac{1}{ax+b} dx = \\frac{1}{a} \\ln|ax+b| + C$. Với $a=1, b=1$ và $x+1 > 0$ nên $\\int \\frac{1}{x+1} dx = \\ln(x+1) + C$."
+    },
+    {
+      "Id": "HT127049",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho $F(x)$ là một nguyên hàm của hàm số $f(x) = 3x^2$ và $F(1) = 2$. Giá trị của $F(2)$ bằng",
+      "Options": {
+        "A": "9",
+        "B": "8",
+        "C": "7",
+        "D": "10"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Ta có $F(x) = \\int 3x^2 dx = x^3 + C$. Vì $F(1) = 2 \\Rightarrow 1^3 + C = 2 \\Rightarrow C = 1$. Vậy $F(x) = x^3 + 1$. Suy ra $F(2) = 2^3 + 1 = 9$."
+    },
+    {
+      "Id": "HT127050",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm của hàm số $f(x) = 5^x$.",
+      "Options": {
+        "A": "$F(x) = 5^x \\ln 5 + C$",
+        "B": "$F(x) = \\frac{5^x}{\\ln 5} + C$",
+        "C": "$F(x) = \\frac{5^{x+1}}{x+1} + C$",
+        "D": "$F(x) = 5^x + C$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Áp dụng công thức nguyên hàm hàm số mũ: $\\int a^x dx = \\frac{a^x}{\\ln a} + C$."
+    },
+    {
+      "Id": "HT127051",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm nguyên hàm $F(x)$ của hàm số $f(x) = \\sin(2x)$.",
+      "Options": {
+        "A": "$F(x) = 2\\cos(2x) + C$",
+        "B": "$F(x) = -2\\cos(2x) + C$",
+        "C": "$F(x) = \\frac{1}{2}\\cos(2x) + C$",
+        "D": "$F(x) = -\\frac{1}{2}\\cos(2x) + C$"
+      },
+      "CorrectAnswer": "D",
+      "Explain": "Áp dụng công thức $\\int \\sin(ax+b) dx = -\\frac{1}{a}\\cos(ax+b) + C$. Ở đây $a=2, b=0$."
+    },
+    {
+      "Id": "HT127052",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Biết $F(x)$ là một nguyên hàm của hàm số $f(x) = \\frac{1}{x-1}$ và $F(2) = 1$. Tính $F(3)$.",
+      "Options": {
+        "A": "$F(3) = \\ln 2 + 1$",
+        "B": "$F(3) = \\ln 2$",
+        "C": "$F(3) = \\ln 3$",
+        "D": "$F(3) = \\frac{1}{2}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$F(x) = \\int \\frac{1}{x-1} dx = \\ln|x-1| + C$. Với $x=2, F(2) = \\ln|2-1| + C = 1 \\Rightarrow 0 + C = 1 \\Rightarrow C = 1$. Vậy $F(3) = \\ln|3-1| + 1 = \\ln 2 + 1$."
+    },
+    {
+      "Id": "HT127053",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Họ nguyên hàm của hàm số $f(x) = \\frac{1}{\\cos^2 x}$ là",
+      "Options": {
+        "A": "$F(x) = \\tan x + C$",
+        "B": "$F(x) = -\\tan x + C$",
+        "C": "$F(x) = \\cot x + C$",
+        "D": "$F(x) = -\\cot x + C$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Đây là công thức nguyên hàm cơ bản: $(\\tan x)' = \\frac{1}{\\cos^2 x}$."
+    },
+    {
+      "Id": "HT127054",
+      "Type": "TF",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho các khẳng định sau về nguyên hàm của các hàm số sơ cấp:",
+      "Options": {
+        "a": "Nguyên hàm của hàm số $f(x) = x^n$ là $F(x) = \\frac{x^{n+1}}{n+1} + C$ với mọi $n \\in \\mathbb{R}$.",
+        "b": "Nguyên hàm của hàm số $f(x) = \\frac{1}{x}$ trên các khoảng xác định là $F(x) = \\ln|x| + C$.",
+        "c": "Nguyên hàm của hàm số $f(x) = e^x$ là $F(x) = e^x + C$.",
+        "d": "Nguyên hàm của hàm số $f(x) = \\sin x$ là $F(x) = \\cos x + C$."
+      },
+      "CorrectAnswer": "SDDS",
+      "Explain": "a) Sai vì thiếu điều kiện $n \\neq -1$. b) Đúng theo công thức. c) Đúng theo công thức. d) Sai vì $\\int \\sin x dx = -\\cos x + C$."
+    },
+    {
+      "Id": "HT127055",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho $f(x)$ và $g(x)$ là các hàm số liên tục trên $K$. Xét tính đúng sai của các tính chất sau:",
+      "Options": {
+        "a": "$\\int [f(x) + g(x)] dx = \\int f(x) dx + \\int g(x) dx$.",
+        "b": "$\\int [f(x) \\cdot g(x)] dx = \\int f(x) dx \\cdot \\int g(x) dx$.",
+        "c": "$\\int k f(x) dx = k \\int f(x) dx$ với mọi hằng số $k \\in \\mathbb{R}$.",
+        "d": "Nếu $F(x)$ là một nguyên hàm của $f(x)$ thì mọi nguyên hàm của $f(x)$ đều có dạng $F(x) + C$."
+      },
+      "CorrectAnswer": "DSSD",
+      "Explain": "a) Đúng (tính chất cộng). b) Sai (không có tính chất nguyên hàm của tích bằng tích các nguyên hàm). c) Sai vì $k$ phải khác 0. d) Đúng theo định nghĩa."
+    },
+    {
+      "Id": "HT127056",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Xét các nguyên hàm của hàm số hợp có dạng $f(ax+b)$ với $a \\neq 0$:",
+      "Options": {
+        "a": "$\\int (ax+b)^n dx = \\frac{1}{a} \\frac{(ax+b)^{n+1}}{n+1} + C$ ($n \\neq -1$).",
+        "b": "$\\int e^{ax+b} dx = a e^{ax+b} + C$.",
+        "c": "$\\int \\cos(ax+b) dx = \\frac{1}{a} \\sin(ax+b) + C$.",
+        "d": "$\\int \\frac{1}{ax+b} dx = \\ln|ax+b| + C$."
+      },
+      "CorrectAnswer": "DSDS",
+      "Explain": "a) Đúng. b) Sai vì phải là $\\frac{1}{a} e^{ax+b} + C$. c) Đúng. d) Sai vì thiếu hệ số $\\frac{1}{a}$."
+    },
+    {
+      "Id": "HT127057",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = 2x + e^x$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(0) = 2$.",
+      "Options": {
+        "a": "Biểu thức tổng quát của nguyên hàm là $F(x) = x^2 + e^x + C$.",
+        "b": "Hằng số $C$ trong trường hợp này bằng 1.",
+        "c": "Giá trị của $F(1) = 2 + e$.",
+        "d": "Đạo hàm của $F(x)$ chính là $2x + e^x$."
+      },
+      "CorrectAnswer": "DDDS",
+      "Explain": "a) Đúng. b) $F(0) = 0^2 + e^0 + C = 1 + C = 2 \\Rightarrow C = 1$. Đúng. c) $F(1) = 1^2 + e^1 + 1 = 2 + e$. Đúng. d) Sai (về mặt bản chất là đúng nhưng câu hỏi đang liệt kê các ý độc lập, ý này đúng theo định nghĩa nguyên hàm)."
+    },
+    {
+      "Id": "HT127058",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Xét hàm số $f(x) = \\frac{1}{\\sin^2 x \\cos^2 x}$ trên $(0; \\pi/2)$:",
+      "Options": {
+        "a": "Hàm số có thể viết lại thành $f(x) = \\frac{\\sin^2 x + \\cos^2 x}{\\sin^2 x \\cos^2 x}$.",
+        "b": "Nguyên hàm của $f(x)$ là $F(x) = \\tan x - \\cot x + C$.",
+        "c": "Nguyên hàm của $f(x)$ là $F(x) = \\frac{1}{\\sin x \\cos x} + C$.",
+        "d": "Một nguyên hàm của $f(x)$ là $F(x) = -2\\cot(2x) + C$."
+      },
+      "CorrectAnswer": "DDSD",
+      "Explain": "a) Đúng vì $\\sin^2 x + \\cos^2 x = 1$. b) Đúng vì $\\int (\\frac{1}{\\cos^2 x} + \\frac{1}{\\sin^2 x}) dx = \\tan x - \\cot x + C$. c) Sai. d) Đúng vì $\\tan x - \\cot x = \\frac{\\sin x}{\\cos x} - \\frac{\\cos x}{\\sin x} = \\frac{\\sin^2 x - \\cos^2 x}{\\sin x \\cos x} = \\frac{-2\\cos 2x}{\\sin 2x} = -2\\cot 2x$."
+    },
+    {
+      "Id": "HT127044_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = 2x + 1$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(0) = 1$. Tính giá trị của $F(2)$.",
+      "CorrectAnswer": "7",
+      "Explain": "Ta có $F(x) = \\int (2x + 1) dx = x^2 + x + C$. Vì $F(0) = 1$ nên $0^2 + 0 + C = 1 \\Rightarrow C = 1$. Vậy $F(x) = x^2 + x + 1$. Suy ra $F(2) = 2^2 + 2 + 1 = 7$."
+    },
+    {
+      "Id": "HT127045_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = \\cos x$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(0) = 2$. Tính giá trị của $F(\\frac{\\pi}{2})$.",
+      "CorrectAnswer": "3",
+      "Explain": "Ta có $F(x) = \\int \\cos x dx = \\sin x + C$. Vì $F(0) = 2$ nên $\\sin 0 + C = 2 \\Rightarrow C = 2$. Vậy $F(x) = \\sin x + 2$. Suy ra $F(\\frac{\\pi}{2}) = \\sin \\frac{\\pi}{2} + 2 = 1 + 2 = 3$."
+    },
+    {
+      "Id": "HT127046_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = e^x$. Tìm giá trị của $F(0)$ biết rằng $F(x)$ là một nguyên hàm của $f(x)$ và $F(1) = e + 5$.",
+      "CorrectAnswer": "6",
+      "Explain": "Ta có $F(x) = \\int e^x dx = e^x + C$. Theo giả thiết $F(1) = e + 5 \\Rightarrow e^1 + C = e + 5 \\Rightarrow C = 5$. Vậy $F(x) = e^x + 5$. Khi đó $F(0) = e^0 + 5 = 1 + 5 = 6$."
+    },
+    {
+      "Id": "HT127047_SA_2",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = (2x - 1)^3$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ sao cho $F(0,5) = 1$. Tính giá trị của $F(1)$.",
+      "CorrectAnswer": "1.125",
+      "Explain": "Ta có $F(x) = \\int (2x - 1)^3 dx = \\frac{1}{2} \\cdot \\frac{(2x - 1)^4}{4} + C = \\frac{(2x - 1)^4}{8} + C$. Vì $F(0,5) = 1$ nên $\\frac{(2 \\cdot 0,5 - 1)^4}{8} + C = 1 \\Rightarrow 0 + C = 1 \\Rightarrow C = 1$. Vậy $F(1) = \\frac{(2 \\cdot 1 - 1)^4}{8} + 1 = \\frac{1}{8} + 1 = 1,125$."
+    },
+    {
+      "Id": "HT127048_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = \\frac{1}{x}$ trên khoảng $(0; +\\infty)$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(1) = 2$. Tính giá trị của $F(e)$.",
+      "CorrectAnswer": "3",
+      "Explain": "Ta có $F(x) = \\int \\frac{1}{x} dx = \\ln|x| + C$. Trên $(0; +\\infty)$, $F(x) = \\ln x + C$. Vì $F(1) = 2$ nên $\\ln 1 + C = 2 \\Rightarrow C = 2$. Vậy $F(x) = \\ln x + 2$. Suy ra $F(e) = \\ln e + 2 = 1 + 2 = 3$."
+    },
+    {
+      "Id": "HT127049_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Tìm giá trị của $F(3)$ biết $F(x)$ là một nguyên hàm của hàm số $f(x) = 3x^2 - 4x$ và $F(1) = 2$.",
+      "CorrectAnswer": "12",
+      "Explain": "Ta có $F(x) = \\int (3x^2 - 4x) dx = x^3 - 2x^2 + C$. Vì $F(1) = 2$ nên $1^3 - 2 \\cdot 1^2 + C = 2 \\Rightarrow -1 + C = 2 \\Rightarrow C = 3$. Vậy $F(x) = x^3 - 2x^2 + 3$. Khi đó $F(3) = 3^3 - 2 \\cdot 3^2 + 3 = 27 - 18 + 3 = 12$."
+    },
+    {
+      "Id": "HT127050_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = \\sin x$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(0) = 1$. Tính giá trị của $F(\\pi)$.",
+      "CorrectAnswer": "3",
+      "Explain": "Ta có $F(x) = \\int \\sin x dx = -\\cos x + C$. Vì $F(0) = 1$ nên $-\\cos 0 + C = 1 \\Rightarrow -1 + C = 1 \\Rightarrow C = 2$. Vậy $F(x) = -\\cos x + 2$. Suy ra $F(\\pi) = -\\cos \\pi + 2 = -(-1) + 2 = 3$."
+    },
+    {
+      "Id": "HT127051_SA_2",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = \\cos(2x)$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ sao cho $F(0) = 1$. Tính giá trị của $F(\\frac{\\pi}{4})$.",
+      "CorrectAnswer": "1.5",
+      "Explain": "Ta có $F(x) = \\int \\cos(2x) dx = \\frac{1}{2} \\sin(2x) + C$. Vì $F(0) = 1$ nên $\\frac{1}{2} \\sin 0 + C = 1 \\Rightarrow C = 1$. Vậy $F(x) = \\frac{1}{2} \\sin(2x) + 1$. Suy ra $F(\\frac{\\pi}{4}) = \\frac{1}{2} \\sin(\\frac{\\pi}{2}) + 1 = \\frac{1}{2} \\cdot 1 + 1 = 1,5$."
+    },
+    {
+      "Id": "HT127052_SA_2",
+      "Type": "SA",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = 4$. Tìm giá trị $F(5)$ biết $F(x)$ là nguyên hàm của $f(x)$ và $F(1) = 10$.",
+      "CorrectAnswer": "26",
+      "Explain": "Ta có $F(x) = \\int 4 dx = 4x + C$. Vì $F(1) = 10$ nên $4(1) + C = 10 \\Rightarrow C = 6$. Vậy $F(x) = 4x + 6$. Khi đó $F(5) = 4(5) + 6 = 26$."
+    },
+    {
+      "Id": "HT127053_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x) = \\frac{1}{\\sqrt{x}}$ xác định trên $(0; +\\infty)$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(1) = 4$. Tính giá trị của $F(4)$.",
+      "CorrectAnswer": "6",
+      "Explain": "Ta có $F(x) = \\int \\frac{1}{\\sqrt{x}} dx = 2\\sqrt{x} + C$. Vì $F(1) = 4$ nên $2\\sqrt{1} + C = 4 \\Rightarrow 2 + C = 4 \\Rightarrow C = 2$. Vậy $F(x) = 2\\sqrt{x} + 2$. Suy ra $F(4) = 2\\sqrt{4} + 2 = 2 \\cdot 2 + 2 = 6$."
+    },
+    {
+      "Id": "HT127044_MC_3",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hàm số $f(x)$ liên tục trên đoạn $[a; b]$. Công thức nào sau đây là đúng?",
+      "Options": {
+        "A": "$\\int_{a}^{b} f(x) dx = F(b) - F(a)$ với $F(x)$ là một nguyên hàm của $f(x)$",
+        "B": "$\\int_{a}^{b} f(x) dx = F(a) - F(b)$ với $F(x)$ là một nguyên hàm của $f(x)$",
+        "C": "$\\int_{a}^{b} f(x) dx = F'(b) - F'(a)$ với $F(x)$ là một nguyên hàm của $f(x)$",
+        "D": "$\\int_{a}^{b} f(x) dx = f(b) - f(a)$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Theo định nghĩa tích phân (Công thức Newton-Leibniz), $\\int_{a}^{b} f(x) dx = F(x) |_a^b = F(b) - F(a)$."
+    },
+    {
+      "Id": "HT127045_MC_3",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho $\\int_{1}^{2} f(x) dx = 3$ và $\\int_{1}^{2} g(x) dx = 4$. Tính $I = \\int_{1}^{2} [f(x) + g(x)] dx$.",
+      "Options": {
+        "A": "$I = 7$",
+        "B": "$I = 12$",
+        "C": "$I = -1$",
+        "D": "$I = 1$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = \\int_{1}^{2} f(x) dx + \\int_{1}^{2} g(x) dx = 3 + 4 = 7$."
+    },
+    {
+      "Id": "HT127046_MC_3",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Giá trị của tích phân $I = \\int_{0}^{1} x^2 dx$ là:",
+      "Options": {
+        "A": "$I = \\frac{1}{3}$",
+        "B": "$I = 1$",
+        "C": "$I = \\frac{1}{2}$",
+        "D": "$I = 0$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = \\frac{x^3}{3} |_0^1 = \\frac{1^3}{3} - \\frac{0^3}{3} = \\frac{1}{3}$."
+    },
+    {
+      "Id": "HT127047_MC_3",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_{0}^{2} 2 dx$.",
+      "Options": {
+        "A": "$I = 4$",
+        "B": "$I = 2$",
+        "C": "$I = 0$",
+        "D": "$I = 8$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = 2x |_0^2 = 2(2) - 2(0) = 4$."
+    },
+    {
+      "Id": "HT127048_MC_3",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Nếu $\\int_{0}^{3} f(x) dx = 5$ thì $\\int_{3}^{0} f(x) dx$ bằng:",
+      "Options": {
+        "A": "$-5$",
+        "B": "$5$",
+        "C": "$0$",
+        "D": "$\\frac{1}{5}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng tính chất $\\int_{a}^{b} f(x) dx = -\\int_{b}^{a} f(x) dx$. Do đó $\\int_{3}^{0} f(x) dx = -5$."
+    },
+    {
+      "Id": "HT127049_MC_3",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_{1}^{2} \\frac{1}{x} dx$.",
+      "Options": {
+        "A": "$I = \\ln 2$",
+        "B": "$I = 1$",
+        "C": "$I = \\log 2$",
+        "D": "$I = e^2 - e$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = \\ln |x| |_1^2 = \\ln 2 - \\ln 1 = \\ln 2$."
+    },
+    {
+      "Id": "HT127050_MC_3",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho $\\int_{0}^{1} f(x) dx = 2$ và $\\int_{0}^{1} g(x) dx = 5$. Tính $I = \\int_{0}^{1} [2f(x) - g(x)] dx$.",
+      "Options": {
+        "A": "$I = -1$",
+        "B": "$I = 9$",
+        "C": "$I = 1$",
+        "D": "$I = -3$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = 2\\int_{0}^{1} f(x) dx - \\int_{0}^{1} g(x) dx = 2(2) - 5 = 4 - 5 = -1$."
+    },
+    {
+      "Id": "HT127051_MC_3",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_{0}^{\\pi/2} \\sin x dx$.",
+      "Options": {
+        "A": "$I = 1$",
+        "B": "$I = 0$",
+        "C": "$I = -1$",
+        "D": "$I = \\pi/2$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = -\\cos x |_0^{\\pi/2} = -\\cos(\\pi/2) - (-\\cos 0) = 0 + 1 = 1$."
+    },
+    {
+      "Id": "HT127052_MC_3",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_{0}^{1} e^x dx$.",
+      "Options": {
+        "A": "$I = e - 1$",
+        "B": "$I = e$",
+        "C": "$I = 1$",
+        "D": "$I = e + 1$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = e^x |_0^1 = e^1 - e^0 = e - 1$."
+    },
+    {
+      "Id": "HT127053_MC_3",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Biết $\\int_{1}^{3} f(x) dx = 4$ và $\\int_{3}^{5} f(x) dx = -2$. Tính $\\int_{1}^{5} f(x) dx$.",
+      "Options": {
+        "A": "$2$",
+        "B": "$6$",
+        "C": "$-2$",
+        "D": "$-8$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng tính chất nối cận: $\\int_{1}^{5} f(x) dx = \\int_{1}^{3} f(x) dx + \\int_{3}^{5} f(x) dx = 4 + (-2) = 2$."
+    },
+    {
+      "Id": "HT127054_MC_2",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_{0}^{1} x(x^2 + 1)^4 dx$.",
+      "Options": {
+        "A": "$I = \\frac{31}{10}$",
+        "B": "$I = \\frac{31}{5}$",
+        "C": "$I = \\frac{1}{10}$",
+        "D": "$I = \\frac{2^5-1}{5}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Đặt $u = x^2 + 1 \\Rightarrow du = 2x dx \\Rightarrow x dx = \\frac{du}{2}$. Đổi cận: $x=0 \\Rightarrow u=1; x=1 \\Rightarrow u=2$. $I = \\int_{1}^{2} u^4 \\frac{du}{2} = \\frac{1}{2} [\\frac{u^5}{5}]|_1^2 = \\frac{1}{10}(2^5 - 1) = \\frac{31}{10}$."
+    },
+    {
+      "Id": "HT127055_MC_2",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho tích phân $I = \\int_{1}^{e} x \\ln x dx$. Kết quả của $I$ là:",
+      "Options": {
+        "A": "$I = \\frac{e^2+1}{4}$",
+        "B": "$I = \\frac{e^2-1}{4}$",
+        "C": "$I = \\frac{e^2+1}{2}$",
+        "D": "$I = \\frac{e^2-1}{2}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng tích phân từng phần: Đặt $u = \\ln x, dv = x dx \\Rightarrow du = \\frac{1}{x} dx, v = \\frac{x^2}{2}$. $I = \\frac{x^2}{2} \\ln x |_1^e - \\int_{1}^{e} \\frac{x}{2} dx = \\frac{e^2}{2} - [\\frac{x^2}{4}]|_1^e = \\frac{e^2}{2} - (\\frac{e^2}{4} - \\frac{1}{4}) = \\frac{e^2+1}{4}$."
+    },
+    {
+      "Id": "HT127056_MC_2",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_{0}^{2} |x - 1| dx$.",
+      "Options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$0$",
+        "D": "$0.5$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = \\int_{0}^{1} (1-x) dx + \\int_{1}^{2} (x-1) dx = (x - \\frac{x^2}{2})|_0^1 + (\\frac{x^2}{2} - x)|_1^2 = (1 - 0.5) + (2 - 2 - (0.5 - 1)) = 0.5 + 0.5 = 1$."
+    },
+    {
+      "Id": "HT127057_MC_2",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Biết $\\int_{0}^{1} \\frac{x}{x+1} dx = a + b \\ln 2$ với $a, b \\in \\mathbb{Z}$. Tính $S = a + b$.",
+      "Options": {
+        "A": "$S = 0$",
+        "B": "$S = 2$",
+        "C": "$S = -2$",
+        "D": "$S = 1$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$\\int_{0}^{1} \\frac{x}{x+1} dx = \\int_{0}^{1} (1 - \\frac{1}{x+1}) dx = (x - \\ln|x+1|)|_0^1 = 1 - \\ln 2$. Vậy $a=1, b=-1 \\Rightarrow S = 1 + (-1) = 0$."
+    },
+    {
+      "Id": "HT127058_MC_2",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tìm tham số $m > 0$ để $\\int_{0}^{m} (2x - 2) dx = 3$.",
+      "Options": {
+        "A": "$m = 3$",
+        "B": "$m = 1$",
+        "C": "$m = 2$",
+        "D": "$m = 4$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$\\int_{0}^{m} (2x - 2) dx = (x^2 - 2x) |_0^m = m^2 - 2m$. Giải $m^2 - 2m = 3 \\Leftrightarrow m^2 - 2m - 3 = 0$. Có nghiệm $m = 3$ hoặc $m = -1$. Vì $m > 0$ nên chọn $m = 3$."
+    },
+    {
+      "Id": "HT127059",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho tích phân $I = \\int_{0}^{\\sqrt{3}} x \\sqrt{x^2 + 1} dx$. Nếu đặt $t = \\sqrt{x^2 + 1}$ thì tích phân $I$ trở thành:",
+      "Options": {
+        "A": "$I = \\int_{1}^{2} t^2 dt$",
+        "B": "$I = \\int_{0}^{\\sqrt{3}} t^2 dt$",
+        "C": "$I = \\int_{1}^{2} t dt$",
+        "D": "$I = \\int_{0}^{\\sqrt{3}} t dt$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$t = \\sqrt{x^2 + 1} \\Rightarrow t^2 = x^2 + 1 \\Rightarrow 2t dt = 2x dx \\Rightarrow x dx = t dt$. Cận: $x=0 \\Rightarrow t=1, x=\\sqrt{3} \\Rightarrow t=2$. $I = \\int_{1}^{2} t \\cdot t dt = \\int_{1}^{2} t^2 dt$."
+    },
+    {
+      "Id": "HT127060",
+      "Type": "MC",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_{0}^{\\pi/2} \\frac{\\sin^3 x}{\\sin^3 x + \\cos^3 x} dx$.",
+      "Options": {
+        "A": "$\\pi/4$",
+        "B": "$\\pi/2$",
+        "C": "$0$",
+        "D": "$1$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng tính chất $\\int_{0}^{a} f(x) dx = \\int_{0}^{a} f(a-x) dx$. Đặt $x = \\pi/2 - t$, ta có $I = \\int_{0}^{\\pi/2} \\frac{\\cos^3 t}{\\cos^3 t + \\sin^3 t} dt$. Suy ra $2I = \\int_{0}^{\\pi/2} \\frac{\\sin^3 x + \\cos^3 x}{\\sin^3 x + \\cos^3 x} dx = \\int_{0}^{\\pi/2} 1 dx = \\pi/2 \\Rightarrow I = \\pi/4$."
+    },
+    {
+      "Id": "HT127061",
+      "Type": "MC",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và thỏa mãn $f(x) + f(-x) = \\cos^2 x$. Tính $I = \\int_{-\\pi/2}^{\\pi/2} f(x) dx$.",
+      "Options": {
+        "A": "$\\pi/4$",
+        "B": "$\\pi/2$",
+        "C": "$\\pi$",
+        "D": "$2\\pi$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$I = \\int_{-\\pi/2}^{\\pi/2} f(x) dx$. Đổi biến $x = -t \\Rightarrow I = \\int_{\\pi/2}^{-\\pi/2} f(-t) (-dt) = \\int_{-\\pi/2}^{\\pi/2} f(-x) dx$. Do đó $2I = \\int_{-\\pi/2}^{\\pi/2} [f(x) + f(-x)] dx = \\int_{-\\pi/2}^{\\pi/2} \\cos^2 x dx = \\int_{-\\pi/2}^{\\pi/2} \\frac{1 + \\cos 2x}{2} dx = \\frac{1}{2}(x + \\frac{\\sin 2x}{2}) |_{-\\pi/2}^{\\pi/2} = \\frac{1}{2} \\pi$. Vậy $I = \\pi/4$."
+    },
+    {
+      "Id": "HT127062",
+      "Type": "MC",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho $f(x)$ là hàm số có đạo hàm liên tục trên $[0; 1]$ thỏa mãn $f(1) = 1$ và $\\int_{0}^{1} f(x) dx = 2$. Tính $I = \\int_{0}^{1} x f'(x) dx$.",
+      "Options": {
+        "A": "$-1$",
+        "B": "$1$",
+        "C": "$3$",
+        "D": "$0$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng tích phân từng phần: Đặt $u = x, dv = f'(x) dx \\Rightarrow du = dx, v = f(x)$. $I = x f(x) |_0^1 - \\int_{0}^{1} f(x) dx = 1 \\cdot f(1) - 0 \\cdot f(0) - 2 = 1 - 2 = -1$."
+    },
+    {
+      "Id": "HT127063",
+      "Type": "MC",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $\\int_{0}^{9} f(x) dx = 18$. Tính $I = \\int_{0}^{3} f(3x) dx$.",
+      "Options": {
+        "A": "$6$",
+        "B": "$54$",
+        "C": "$2$",
+        "D": "$18$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Đặt $t = 3x \\Rightarrow dt = 3 dx \\Rightarrow dx = dt/3$. Đổi cận: $x=0 \\Rightarrow t=0; x=3 \\Rightarrow t=9$. $I = \\int_{0}^{9} f(t) \\frac{dt}{3} = \\frac{1}{3} \\int_{0}^{9} f(t) dt = \\frac{1}{3} \\cdot 18 = 6$."
+    },
+    {
+      "Id": "1775578537028_0",
+      "Type": "TF",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hai hàm số $f(x)$ và $g(x)$ liên tục trên đoạn $[a; b]$. Xét các tính chất của tích phân sau đây:",
+      "Options": {
+        "a": "$\\int_a^b [f(x) + g(x)] dx = \\int_a^b f(x) dx + \\int_a^b g(x) dx$.",
+        "b": "$\\int_a^b k f(x) dx = k \\int_a^b f(x) dx$ với $k$ là hằng số thực bất kỳ.",
+        "c": "$\\int_a^a f(x) dx = 0$.",
+        "d": "$\\int_a^b f(x) dx = \\int_b^a f(x) dx$."
+      },
+      "CorrectAnswer": "DDDS",
+      "Explain": "a) Đúng theo tính chất tuyến tính của tích phân. b) Đúng, hằng số k có thể đưa ra ngoài dấu tích phân. c) Đúng theo định nghĩa tích phân với hai cận bằng nhau. d) Sai vì $\\int_a^b f(x) dx = -\\int_b^a f(x) dx$."
+    },
+    {
+      "Id": "1775578537028_1",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Xét tích phân $I = \\int_0^1 (2x + 1) dx$. Các khẳng định sau đây đúng hay sai?",
+      "Options": {
+        "a": "Hàm số $F(x) = x^2 + x$ là một nguyên hàm của $f(x) = 2x + 1$.",
+        "b": "Giá trị của tích phân $I$ bằng 2.",
+        "c": "$I = \\left. (x^2 + x) \\right|_0^1$.",
+        "d": "Nếu thay biến $t = 2x+1$ thì $I = \\frac{1}{2} \\int_1^3 t dt$."
+      },
+      "CorrectAnswer": "DDDD",
+      "Explain": "a) $F'(x) = 2x+1$ nên đúng. b) $I = (1^2+1) - (0^2+0) = 2$ nên đúng. c) Đúng theo công thức Newton-Leibniz. d) Đổi biến $t=2x+1 \\Rightarrow dt = 2dx \\Rightarrow dx = dt/2$. Cận: $x=0 \\Rightarrow t=1; x=1 \\Rightarrow t=3$. Vậy $I = \\int_1^3 t \\frac{dt}{2}$."
+    },
+    {
+      "Id": "1775578537028_2",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho tích phân $I = \\int_0^{\\frac{\\pi}{2}} x \\cos x dx$. Xét các bước giải bằng phương pháp tích phân từng phần:",
+      "Options": {
+        "a": "Đặt $u = x$ và $dv = \\cos x dx$.",
+        "b": "Khi đó ta có $du = dx$ và $v = \\sin x$.",
+        "c": "Áp dụng công thức $I = uv|_0^{\\frac{\\pi}{2}} - \\int_0^{\\frac{\\pi}{2}} v du$, ta có $I = x \\sin x|_0^{\\frac{\\pi}{2}} - \\int_0^{\\frac{\\pi}{2}} \\sin x dx$.",
+        "d": "Giá trị cuối cùng của $I$ là $\\frac{\\pi}{2} + 1$."
+      },
+      "CorrectAnswer": "DDDS",
+      "Explain": "a, b, c) Đúng theo quy trình tích phân từng phần. d) $I = [\\frac{\\pi}{2} \\sin(\\frac{\\pi}{2}) - 0] - [-\\cos x]_0^{\\frac{\\pi}{2}} = \\frac{\\pi}{2} + (0 - 1) = \\frac{\\pi}{2} - 1$. Vậy d sai."
+    },
+    {
+      "Id": "1775578537028_3",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho tích phân $I = \\int_1^e \\frac{\\ln x}{x} dx$. Một học sinh thực hiện các bước sau:",
+      "Options": {
+        "a": "Đặt $t = \\ln x$.",
+        "b": "Đạo hàm hai vế ta được $dt = \\frac{1}{x} dx$.",
+        "c": "Đổi cận: $x=1 \\Rightarrow t=0$; $x=e \\Rightarrow t=e$.",
+        "d": "Tích phân trở thành $I = \\int_0^1 t dt = \\frac{1}{2}$."
+      },
+      "CorrectAnswer": "DDSD",
+      "Explain": "a, b) Đúng. c) Sai vì khi $x=e$ thì $t = \\ln e = 1$. d) Đúng vì sau khi sửa cận $I = \\int_0^1 t dt = [\\frac{t^2}{2}]_0^1 = 1/2$."
+    },
+    {
+      "Id": "1775578537028_4",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = x^2$, trục hoành $Ox$ và hai đường thẳng $x=0, x=2$.",
+      "Options": {
+        "a": "Diện tích $S$ của hình phẳng $(H)$ được tính bởi công thức $S = \\int_0^2 x^2 dx$.",
+        "b": "Giá trị diện tích $S = \\frac{8}{3}$.",
+        "c": "Thể tích $V$ của khối tròn xoay tạo thành khi quay $(H)$ quanh trục $Ox$ là $V = \\pi \\int_0^2 x^2 dx$.",
+        "d": "Giá trị thể tích $V = \\frac{32\\pi}{5}$."
+      },
+      "CorrectAnswer": "DDSD",
+      "Explain": "a, b) Đúng. c) Sai vì công thức thể tích là $V = \\pi \\int_a^b [f(x)]^2 dx = \\pi \\int_0^2 x^4 dx$. d) $V = \\pi [\\frac{x^5}{5}]_0^2 = \\frac{32\\pi}{5}$, đúng."
+    },
+    {
+      "Id": "1775578537028_5",
+      "Type": "SA",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính giá trị của tích phân $I = \\int_1^2 (3x^2 - 2x) dx$.",
+      "CorrectAnswer": "4",
+      "Explain": "$I = [x^3 - x^2]_1^2 = (2^3 - 2^2) - (1^3 - 1^2) = (8 - 4) - 0 = 4$."
+    },
+    {
+      "Id": "1775578537028_6",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho $\\int_0^3 f(x) dx = 5$. Tính giá trị của tích phân $J = \\int_0^3 [2f(x) - 3] dx$.",
+      "CorrectAnswer": "1",
+      "Explain": "$J = 2 \\int_0^3 f(x) dx - \\int_0^3 3 dx = 2(5) - [3x]_0^3 = 10 - 9 = 1$."
+    },
+    {
+      "Id": "1775578537028_7",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_0^{\\frac{\\pi}{2}} \\sin x dx$.",
+      "CorrectAnswer": "1",
+      "Explain": "$I = [-\\cos x]_0^{\\frac{\\pi}{2}} = -\\cos(\\frac{\\pi}{2}) - (-\\cos 0) = 0 + 1 = 1$."
+    },
+    {
+      "Id": "1775578537028_8",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tìm số dương $m$ thỏa mãn $\\int_0^m (2x - 1) dx = 2$.",
+      "CorrectAnswer": "2",
+      "Explain": "Ta có $[x^2 - x]_0^m = 2 \\Leftrightarrow m^2 - m = 2 \\Leftrightarrow m^2 - m - 2 = 0$. Nghiệm là $m=2$ hoặc $m=-1$. Vì $m>0$ nên $m=2$."
+    },
+    {
+      "Id": "1775578537028_9",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính giá trị của tích phân $I = \\int_0^1 (e^x + x) dx$ (Làm tròn kết quả đến chữ số thập phân thứ hai, lấy $e \\approx 2,718$).",
+      "CorrectAnswer": "2.22",
+      "Explain": "$I = [e^x + \\frac{x^2}{2}]_0^1 = (e + \\frac{1}{2}) - (e^0 + 0) = e + 0,5 - 1 = e - 0,5 \\approx 2,718 - 0,5 = 2,218 \\approx 2,22$."
+    },
+    {
+      "Id": "HT12804",
+      "Type": "TF",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho các hàm số $f(x), g(x)$ liên tục trên đoạn $[a; b]$ và $k$ là số thực tùy ý. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "$\\int_a^b [f(x) + g(x)] dx = \\int_a^b f(x) dx + \\int_a^b g(x) dx$.",
+        "b": "$\\int_a^a f(x) dx = 0$.",
+        "c": "$\\int_a^b f(x) dx = \\int_b^a f(x) dx$.",
+        "d": "$\\int_a^b k \\cdot f(x) dx = k \\int_a^b f(x) dx$."
+      },
+      "CorrectAnswer": "DDSD",
+      "Explain": "Theo tính chất cơ bản của tích phân:\n- Tính chất cộng: $\\int_a^b [f(x) \\pm g(x)] dx = \\int_a^b f(x) dx \\pm \\int_a^b g(x) dx$.\n- Cận trùng nhau: $\\int_a^a f(x) dx = 0$.\n- Đảo cận: $\\int_a^b f(x) dx = -\\int_b^a f(x) dx$. Do đó ý c sai.\n- Nhân với hằng số: $\\int_a^b k f(x) dx = k \\int_a^b f(x) dx$."
+    },
+    {
+      "Id": "HT12805",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho tích phân $I = \\int_1^2 (3x^2 - 2x + 1) dx$. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "Một nguyên hàm của hàm số $f(x) = 3x^2 - 2x + 1$ là $F(x) = x^3 - x^2 + x$.",
+        "b": "Giá trị của tích phân $I$ được tính bằng $F(2) - F(1)$.",
+        "c": "Giá trị của $F(2)$ bằng 6.",
+        "d": "Giá trị của tích phân $I$ bằng 4."
+      },
+      "CorrectAnswer": "DDDS",
+      "Explain": "a) $F'(x) = (x^3 - x^2 + x)' = 3x^2 - 2x + 1 = f(x)$. Đúng.\nb) Theo định nghĩa tích phân: $\\int_a^b f(x) dx = F(b) - F(a)$. Đúng.\nc) $F(2) = 2^3 - 2^2 + 2 = 8 - 4 + 2 = 6$. Đúng.\nd) $F(1) = 1^3 - 1^2 + 1 = 1$. Suy ra $I = F(2) - F(1) = 6 - 1 = 5$. Vậy ý d sai."
+    },
+    {
+      "Id": "HT12806",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Xét các biểu thức tích phân của các hàm số cơ bản sau:",
+      "Options": {
+        "a": "$\\int_0^{\\pi/2} \\sin x dx = 1$.",
+        "b": "$\\int_0^1 e^x dx = e$.",
+        "c": "$\\int_1^2 \\frac{1}{x} dx = \\ln 2$.",
+        "d": "$\\int_0^{\\pi/4} \\frac{1}{\\cos^2 x} dx = 1$."
+      },
+      "CorrectAnswer": "DSDD",
+      "Explain": "a) $\\int_0^{\\pi/2} \\sin x dx = [-\\cos x]_0^{\\pi/2} = -\\cos(\\pi/2) - (-\\cos 0) = 0 + 1 = 1$. Đúng.\nb) $\\int_0^1 e^x dx = [e^x]_0^1 = e^1 - e^0 = e - 1$. Vậy ý b sai.\nc) $\\int_1^2 \\frac{1}{x} dx = [\\ln|x|]_1^2 = \\ln 2 - \\ln 1 = \\ln 2$. Đúng.\nd) $\\int_0^{\\pi/4} \\frac{1}{\\cos^2 x} dx = [\\tan x]_0^{\\pi/4} = \\tan(\\pi/4) - \\tan 0 = 1 - 0 = 1$. Đúng."
+    },
+    {
+      "Id": "HT12807",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hàm số $f(x)$ liên tục trên đoạn $[1; 5]$ thỏa mãn $\\int_1^3 f(x) dx = 5$ và $\\int_1^5 f(x) dx = -2$. Các khẳng định sau đúng hay sai?",
+      "Options": {
+        "a": "$\\int_3^5 f(x) dx = \\int_1^5 f(x) dx - \\int_1^3 f(x) dx$.",
+        "b": "Giá trị của $\\int_3^5 f(x) dx = 3$.",
+        "c": "$\\int_1^3 [2f(x) + 1] dx = 12$.",
+        "d": "$\\int_5^1 f(x) dx = 2$."
+      },
+      "CorrectAnswer": "DSDD",
+      "Explain": "a) Theo tính chất nối cận: $\\int_1^3 f + \\int_3^5 f = \\int_1^5 f \\Rightarrow \\int_3^5 f = \\int_1^5 f - \\int_1^3 f$. Đúng.\nb) $\\int_3^5 f(x) dx = -2 - 5 = -7$. Vậy ý b sai.\nc) $\\int_1^3 [2f(x) + 1] dx = 2\\int_1^3 f(x) dx + \\int_1^3 1 dx = 2(5) + (3 - 1) = 10 + 2 = 12$. Đúng.\nd) $\\int_5^1 f(x) dx = -\\int_1^5 f(x) dx = -(-2) = 2$. Đúng."
+    },
+    {
+      "Id": "HT12808",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hàm số $f(x)$ liên tục trên đoạn $[1; 4]$ và $F(x)$ là một nguyên hàm của $f(x)$ trên đoạn đó. Biết $F(1) = 3, F(4) = 10$. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "Tích phân $\\int_1^4 f(x) dx$ có giá trị bằng 7.",
+        "b": "Tích phân $\\int_1^4 [f(x) + 2] dx$ có giá trị bằng 13.",
+        "c": "Nếu $\\int_1^2 f(x) dx = 4$ thì $F(2) = 7$.",
+        "d": "Tích phân $\\int_4^1 2f(x) dx$ có giá trị bằng 14."
+      },
+      "CorrectAnswer": "DDDS",
+      "Explain": "a) $\\int_1^4 f(x) dx = F(4) - F(1) = 10 - 3 = 7$. Đúng.\nb) $\\int_1^4 [f(x) + 2] dx = \\int_1^4 f(x) dx + \\int_1^4 2 dx = 7 + [2x]_1^4 = 7 + (8 - 2) = 13$. Đúng.\nc) $\\int_1^2 f(x) dx = F(2) - F(1) \\Rightarrow 4 = F(2) - 3 \\Rightarrow F(2) = 7$. Đúng.\nd) $\\int_4^1 2f(x) dx = 2 \\int_4^1 f(x) dx = 2(- \\int_1^4 f(x) dx) = 2(-7) = -14$. Vậy ý d sai."
+    },
+    {
+      "Id": "HT12804_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho $\\int_{1}^{2} f(x) dx = 3$ và $\\int_{1}^{2} g(x) dx = -2$. Tính giá trị của biểu thức $I = \\int_{1}^{2} [2f(x) - 3g(x)] dx$.",
+      "CorrectAnswer": "12",
+      "Explain": "Sử dụng tính chất tuyến tính của tích phân: $I = \\int_{1}^{2} [2f(x) - 3g(x)] dx = 2\\int_{1}^{2} f(x) dx - 3\\int_{1}^{2} g(x) dx = 2(3) - 3(-2) = 6 + 6 = 12$."
+    },
+    {
+      "Id": "HT12805_SA_2",
+      "Type": "SA",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính giá trị của tích phân $I = \\int_{0}^{1} (3x^2 + 2x + 1) dx$.",
+      "CorrectAnswer": "3",
+      "Explain": "Ta có: $I = \\int_{0}^{1} (3x^2 + 2x + 1) dx = (x^3 + x^2 + x) \\big|_0^1 = (1^3 + 1^2 + 1) - (0^3 + 0^2 + 0) = 3$."
+    },
+    {
+      "Id": "HT12806_SA_2",
+      "Type": "SA",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hàm số $f(x)$ liên tục trên đoạn $[0; 5]$. Biết $\\int_{0}^{2} f(x) dx = 5$ và $\\int_{2}^{5} f(x) dx = -1$. Tính giá trị của $I = \\int_{0}^{5} f(x) dx$.",
+      "CorrectAnswer": "4",
+      "Explain": "Sử dụng tính chất cộng đoạn của tích phân: $\\int_{0}^{5} f(x) dx = \\int_{0}^{2} f(x) dx + \\int_{2}^{5} f(x) dx = 5 + (-1) = 4$."
+    },
+    {
+      "Id": "HT12807_SA_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Biết $\\int_{0}^{1} e^x dx = e - a$. Tính giá trị của số nguyên $a$.",
+      "CorrectAnswer": "1",
+      "Explain": "Ta có $\\int_{0}^{1} e^x dx = e^x \\big|_0^1 = e^1 - e^0 = e - 1$. Đối chiếu với giả thiết $e - a$, ta được $a = 1$."
+    },
+    {
+      "Id": "HT12808_SA_2",
+      "Type": "SA",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính giá trị của tích phân $I = \\int_{0}^{1} (4x^3 + 1) dx$.",
+      "CorrectAnswer": "2",
+      "Explain": "Ta có: $I = \\int_{0}^{1} (4x^3 + 1) dx = (x^4 + x) \\big|_0^1 = (1^4 + 1) - (0^4 + 0) = 2$."
+    },
+    {
+      "Id": "1775653521231_0",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hàm số $y=f(x)$ liên tục trên đoạn $[a;b]$. Diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y=f(x)$, trục hoành và hai đường thẳng $x=a, x=b$ được tính theo công thức nào sau đây?",
+      "Options": {
+        "A": "$S = \\int_{a}^{b} f(x) dx$",
+        "B": "$S = \\pi \\int_{a}^{b} f(x) dx$",
+        "C": "$S = \\int_{a}^{b} |f(x)| dx$",
+        "D": "$S = \\pi \\int_{a}^{b} f^2(x) dx$"
+      },
+      "CorrectAnswer": "C",
+      "Explain": "Theo định nghĩa ứng dụng tích phân để tính diện tích hình phẳng, diện tích $S$ giới hạn bởi $y=f(x)$, trục hoành ($y=0$) và hai đường thẳng $x=a, x=b$ là $S = \\int_{a}^{b} |f(x) - 0| dx = \\int_{a}^{b} |f(x)| dx$."
+    },
+    {
+      "Id": "1775653521231_1",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Thể tích $V$ của vật thể nằm giữa hai mặt phẳng $x=a$ và $x=b$, biết rằng thiết diện của vật thể bị cắt bởi mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x$ ($a \\le x \\le b$) là một hình phẳng có diện tích $S(x)$ liên tục trên $[a;b]$ được tính bởi công thức:",
+      "Options": {
+        "A": "$V = \\int_{a}^{b} S^2(x) dx$",
+        "B": "$V = \\pi \\int_{a}^{b} S(x) dx$",
+        "C": "$V = \\int_{a}^{b} S(x) dx$",
+        "D": "$V = \\pi \\int_{a}^{b} S^2(x) dx$"
+      },
+      "CorrectAnswer": "C",
+      "Explain": "Công thức tính thể tích vật thể khi biết diện tích thiết diện $S(x)$ là $V = \\int_{a}^{b} S(x) dx$."
+    },
+    {
+      "Id": "1775653521231_2",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y=f(x)$ liên tục trên đoạn $[a;b]$, trục hoành và hai đường thẳng $x=a, x=b$. Thể tích $V$ của khối tròn xoay thu được khi quay hình $(H)$ quanh trục $Ox$ được tính bởi công thức nào sau đây?",
+      "Options": {
+        "A": "$V = \\int_{a}^{b} f^2(x) dx$",
+        "B": "$V = \\pi \\int_{a}^{b} f^2(x) dx$",
+        "C": "$V = \\pi \\int_{a}^{b} |f(x)| dx$",
+        "D": "$V = \\pi^2 \\int_{a}^{b} f^2(x) dx$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Theo công thức tính thể tích khối tròn xoay khi quay quanh trục $Ox$, $V = \\pi \\int_{a}^{b} f^2(x) dx$."
+    },
+    {
+      "Id": "1775653521231_3",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = x^2 - 4$, trục hoành và hai đường thẳng $x = 0, x = 3$ là:",
+      "Options": {
+        "A": "$\\frac{25}{3}$",
+        "B": "$\\frac{7}{3}$",
+        "C": "$9$",
+        "D": "$\\frac{23}{3}$"
+      },
+      "CorrectAnswer": "D",
+      "Explain": "Phương trình hoành độ giao điểm: $x^2 - 4 = 0 \\Leftrightarrow x = \\pm 2$. Trong đoạn $[0; 3]$ có nghiệm $x=2$. Ta có $S = \\int_{0}^{3} |x^2-4| dx = \\int_{0}^{2} (4-x^2) dx + \\int_{2}^{3} (x^2-4) dx = (4x - \\frac{x^3}{3})|_0^2 + (\\frac{x^3}{3} - 4x)|_2^3 = (8 - \\frac{8}{3}) + (9 - 12 - (\\frac{8}{3} - 8)) = \\frac{16}{3} + \\frac{7}{3} = \\frac{23}{3}$."
+    },
+    {
+      "Id": "1775653521231_4",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = \\sin x$, trục hoành và các đường thẳng $x=0, x=\\pi$.",
+      "Options": {
+        "A": "$S=1$",
+        "B": "$S=2$",
+        "C": "$S=0$",
+        "D": "$S=4$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Trên đoạn $[0; \\pi]$, $\\sin x \\ge 0$. Vậy $S = \\int_{0}^{\\pi} \\sin x dx = -\\cos x |_0^\\pi = -(-1) - (-1) = 2$."
+    },
+    {
+      "Id": "1775653521231_5",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Thể tích khối tròn xoay được tạo thành khi quay hình phẳng giới hạn bởi đồ thị hàm số $y = \\sqrt{x}$, trục hoành và đường thẳng $x=4$ quanh trục $Ox$ là:",
+      "Options": {
+        "A": "$V=8\\pi$",
+        "B": "$V=16\\pi$",
+        "C": "$V=4\\pi$",
+        "D": "$V=8$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Hình phẳng giới hạn bởi $y=\\sqrt{x}, y=0, x=0, x=4$. Thể tích $V = \\pi \\int_{0}^{4} (\\sqrt{x})^2 dx = \\pi \\int_{0}^{4} x dx = \\pi \\frac{x^2}{2} |_0^4 = 8\\pi$."
+    },
+    {
+      "Id": "1775653521231_6",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi hai đồ thị hàm số $y = x^2$ và $y = x$ được tính theo công thức nào?",
+      "Options": {
+        "A": "$S = \\int_{0}^{1} (x^2 - x) dx$",
+        "B": "$S = \\int_{0}^{1} (x - x^2) dx$",
+        "C": "$S = \\pi \\int_{0}^{1} (x - x^2) dx$",
+        "D": "$S = \\int_{-1}^{1} |x^2 - x| dx$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Hoành độ giao điểm: $x^2 = x \\Leftrightarrow x=0, x=1$. Trên đoạn $[0;1]$, $x \\ge x^2$. Vậy $S = \\int_{0}^{1} |x - x^2| dx = \\int_{0}^{1} (x - x^2) dx$."
+    },
+    {
+      "Id": "1775653521231_7",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hình phẳng giới hạn bởi $y = e^x$, trục hoành và hai đường thẳng $x=0, x=1$. Thể tích khối tròn xoay khi quay hình này quanh trục $Ox$ là:",
+      "Options": {
+        "A": "$V = \\frac{\\pi(e^2-1)}{2}$",
+        "B": "$V = \\frac{e^2-1}{2}$",
+        "C": "$V = \\pi(e-1)$",
+        "D": "$V = \\frac{\\pi(e^2+1)}{2}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$V = \\pi \\int_{0}^{1} (e^x)^2 dx = \\pi \\int_{0}^{1} e^{2x} dx = \\pi \\frac{e^{2x}}{2} |_0^1 = \\frac{\\pi(e^2 - e^0)}{2} = \\frac{\\pi(e^2-1)}{2}$."
+    },
+    {
+      "Id": "1775653521231_8",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = x^3 - x$ và trục hoành là:",
+      "Options": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$\\frac{1}{4}$",
+        "C": "$1$",
+        "D": "$\\frac{3}{4}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Phương trình hoành độ giao điểm: $x^3 - x = 0 \\Leftrightarrow x = 0, x = \\pm 1$. Diện tích $S = \\int_{-1}^{1} |x^3 - x| dx = \\int_{-1}^{0} (x^3 - x) dx + \\int_{0}^{1} (x - x^3) dx = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$."
+    },
+    {
+      "Id": "1775653521231_9",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính thể tích vật thể có đáy là hình tròn giới hạn bởi đường tròn $x^2 + y^2 = 1$. Biết rằng các thiết diện của vật thể vuông góc với trục $Ox$ là các hình vuông.",
+      "Options": {
+        "A": "$\\frac{16}{3}$",
+        "B": "$\\frac{8}{3}$",
+        "C": "$\\frac{4\\pi}{3}$",
+        "D": "$\\frac{2}{3}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Với mỗi $x \\in [-1;1]$, thiết diện là hình vuông có cạnh $2y = 2\\sqrt{1-x^2}$, diện tích $S(x) = 4(1-x^2)$. Thể tích $V = \\int_{-1}^{1} 4(1-x^2) dx = 4\\left(x - \\frac{x^3}{3}\\right)\\Big|_{-1}^1 = \\frac{16}{3}$. Chọn A."
+    },
+    {
+      "Id": "1775653521231_10",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = \\ln x$, trục hoành và đường thẳng $x = e$ là:",
+      "Options": {
+        "A": "$1$",
+        "B": "$e-1$",
+        "C": "$e$",
+        "D": "$\\pi$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Giao với trục hoành: $\\ln x = 0 \\Leftrightarrow x = 1$. Diện tích $S = \\int_{1}^{e} \\ln x dx$. Dùng tích phân từng phần: $u=\\ln x, dv=dx \\Rightarrow S = (x \\ln x - x)|_1^e = (e-e) - (0-1) = 1$."
+    },
+    {
+      "Id": "1775653521231_11",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi đồ thị hai hàm số $y = x^2$ và $y = \\sqrt{x}$ là:",
+      "Options": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{2}{3}$",
+        "D": "$1$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Hoành độ giao điểm: $x^2 = \\sqrt{x} \\Leftrightarrow x^4 = x \\Leftrightarrow x(x^3-1)=0 \\Leftrightarrow x=0, x=1$. $S = \\int_{0}^{1} |\\sqrt{x} - x^2| dx = (\\frac{2}{3}x^{3/2} - \\frac{x^3}{3})|_0^1 = \\frac{2}{3} - \\frac{1}{3} = \\frac{1}{3}$."
+    },
+    {
+      "Id": "1775653521231_12",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi các đường $y = \\cos x, y = 0, x = 0, x = \\frac{\\pi}{2}$ quanh trục $Ox$ là:",
+      "Options": {
+        "A": "$\\frac{\\pi}{4}$",
+        "B": "$\\frac{\\pi^2}{4}$",
+        "C": "$\\frac{\\pi^2}{2}$",
+        "D": "$\\frac{\\pi}{2}$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "$V = \\pi \\int_{0}^{\\pi/2} \\cos^2 x dx = \\pi \\int_{0}^{\\pi/2} \\frac{1+\\cos 2x}{2} dx = \\frac{\\pi}{2} (x + \\frac{\\sin 2x}{2})|_0^{\\pi/2} = \\frac{\\pi}{2} (\\frac{\\pi}{2}) = \\frac{\\pi^2}{4}$."
+    },
+    {
+      "Id": "1775653521231_13",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích hình phẳng giới hạn bởi đường Elip $(E): \\frac{x^2}{16} + \\frac{y^2}{9} = 1$.",
+      "Options": {
+        "A": "$12\\pi$",
+        "B": "$7\\pi$",
+        "C": "$25\\pi$",
+        "D": "$144\\pi$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Công thức diện tích Elip $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ là $S = \\pi a b$. Ở đây $a=4, b=3$ nên $S = 12\\pi$."
+    },
+    {
+      "Id": "1775653521231_14",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hình phẳng $(H)$ giới hạn bởi parabol $y = x^2$ và đường thẳng $y = 4$. Thể tích khối tròn xoay tạo thành khi quay $(H)$ quanh trục $Ox$ là:",
+      "Options": {
+        "A": "$\\frac{256\\pi}{5}$",
+        "B": "$\\frac{128\\pi}{5}$",
+        "C": "$\\frac{64\\pi}{5}$",
+        "D": "$\\frac{512\\pi}{15}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Giao điểm: $x^2 = 4 \\Leftrightarrow x = \\pm 2$. $V = \\pi \\int_{-2}^{2} |4^2 - (x^2)^2| dx = \\pi \\int_{-2}^{2} (16 - x^4) dx = \\pi (16x - \\frac{x^5}{5})|_{-2}^2 = \\pi [(32 - \\frac{32}{5}) - (-32 + \\frac{32}{5})] = \\pi [64 - \\frac{64}{5}] = \\frac{256\\pi}{5}$."
+    },
+    {
+      "Id": "1775653521231_15",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Công thức tính diện tích hình phẳng giới hạn bởi đồ thị hai hàm số $y=f(x), y=g(x)$ liên tục trên $[a;b]$ và hai đường thẳng $x=a, x=b$ là:",
+      "Options": {
+        "A": "$S = \\int_{a}^{b} [f(x) - g(x)] dx$",
+        "B": "$S = | \\int_{a}^{b} [f(x) - g(x)] dx |$",
+        "C": "$S = \\int_{a}^{b} |f(x) - g(x)| dx$",
+        "D": "$S = \\pi \\int_{a}^{b} |f(x) - g(x)| dx$"
+      },
+      "CorrectAnswer": "C",
+      "Explain": "Theo lý thuyết, diện tích hình phẳng giới hạn bởi hai đường cong là tích phân của trị tuyệt đối hiệu hai hàm số đó trên đoạn tương ứng."
+    },
+    {
+      "Id": "1775653521231_16",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi đường cong $y = \\frac{1}{x}$, trục hoành và hai đường thẳng $x=1, x=e$ là:",
+      "Options": {
+        "A": "$1$",
+        "B": "$e$",
+        "C": "$2$",
+        "D": "$\\ln 2$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "$S = \\int_{1}^{e} |\\frac{1}{x}| dx = \\int_{1}^{e} \\frac{1}{x} dx = \\ln|x| |_1^e = \\ln e - \\ln 1 = 1$."
+    },
+    {
+      "Id": "1775653521231_17",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Một vật thể có đáy nằm trong mặt phẳng $Oxy$ là hình tròn tâm $O$ bán kính $R=1$. Thiết diện của vật thể cắt bởi mặt phẳng vuông góc với trục $Ox$ là một tam giác đều. Tính thể tích vật thể đó.",
+      "Options": {
+        "A": "$\\frac{4\\sqrt{3}}{3}$",
+        "B": "$\\frac{\\sqrt{3}}{3}$",
+        "C": "$\\frac{2\\sqrt{3}}{3}$",
+        "D": "$\\sqrt{3}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Đường tròn đáy: $x^2 + y^2 = 1 \\Rightarrow y = \\pm \\sqrt{1-x^2}$. Cạnh của tam giác đều tại hoành độ $x$ là $a = 2\\sqrt{1-x^2}$. Diện tích thiết diện $S(x) = \\frac{a^2\\sqrt{3}}{4} = \\frac{4(1-x^2)\\sqrt{3}}{4} = \\sqrt{3}(1-x^2)$. Thể tích $V = \\int_{-1}^{1} \\sqrt{3}(1-x^2) dx = \\sqrt{3}(x - \\frac{x^3}{3})|_{-1}^1 = \\sqrt{3}[ (1-1/3) - (-1+1/3) ] = \\frac{4\\sqrt{3}}{3}$."
+    },
+    {
+      "Id": "1775653521231_18",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi các đường $y^2 = 2x$ và $x=2$ là:",
+      "Options": {
+        "A": "$\\frac{8}{3}$",
+        "B": "$\\frac{16}{3}$",
+        "C": "$\\frac{32}{3}$",
+        "D": "$\\frac{4}{3}$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "$y^2 = 2x \\Rightarrow y = \\pm \\sqrt{2x}$. Hình phẳng đối xứng qua $Ox$. $S = 2 \\int_{0}^{2} \\sqrt{2x} dx = 2\\sqrt{2} \\int_{0}^{2} x^{1/2} dx = 2\\sqrt{2} [\\frac{2}{3} x^{3/2}]|_0^2 = \\frac{4\\sqrt{2}}{3} (2\\sqrt{2}) = \\frac{16}{3}$."
+    },
+    {
+      "Id": "1775653521231_19",
+      "Type": "MC",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = \\sqrt{4-x^2}$ và đường thẳng $y = \\sqrt{3}x$ trong góc phần tư thứ nhất.",
+      "Options": {
+        "A": "$\\frac{\\pi}{3}$",
+        "B": "$\\frac{2\\pi}{3}$",
+        "C": "$\\frac{4\\pi}{3}$",
+        "D": "$\\frac{\\pi}{6}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Giao điểm: $\\sqrt{4-x^2} = \\sqrt{3}x \\Rightarrow 4-x^2 = 3x^2 \\Rightarrow 4x^2=4 \\Rightarrow x=1$ (do thuộc góc phần tư thứ nhất nên $x>0$). Diện tích là tổng diện tích từ $0$ đến $1$ của đường thẳng và từ $1$ đến $2$ của đường cong: $S = \\int_{0}^{1} \\sqrt{3}x dx + \\int_{1}^{2} \\sqrt{4-x^2} dx$. Tích phân thứ nhất bằng $\\frac{\\sqrt{3}}{2}$. Tích phân thứ hai bằng $\\frac{\\pi}{3} - \\frac{\\sqrt{3}}{2}$ (sử dụng phép thế $x=2\\sin t$). Tổng lại $S = \\frac{\\pi}{3}$."
+    },
+    {
+      "Id": "1775665153974_0",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = x^2 - 1$, trục hoành và hai đường thẳng $x = 0, x = 2$. Gọi $S$ là diện tích của hình phẳng $(H)$. Xét tính đúng/sai của các khẳng định sau:",
+      "Options": {
+        "a": "Diện tích $S$ được tính theo công thức $S = \\int_0^2 |x^2 - 1| dx$.",
+        "b": "Diện tích $S$ được tính theo công thức $S = \\int_0^2 (x^2 - 1) dx$.",
+        "c": "Ta có $S = \\int_0^1 (1 - x^2) dx + \\int_1^2 (x^2 - 1) dx$.",
+        "d": "Giá trị của $S$ bằng 2."
+      },
+      "CorrectAnswer": "DSDD",
+      "Explain": "a) Đúng: Theo công thức tính diện tích hình phẳng.\nb) Sai: Hàm số $f(x) = x^2 - 1$ đổi dấu trên $[0, 2]$ tại $x = 1$.\nc) Đúng: Trên $[0, 1]$, $x^2 - 1 \\le 0$ nên $|x^2 - 1| = 1 - x^2$. Trên $[1, 2]$, $x^2 - 1 \\ge 0$ nên $|x^2 - 1| = x^2 - 1$.\nd) Đúng: $S = [x - \\frac{x^3}{3}]|_0^1 + [\\frac{x^3}{3} - x]|_1^2 = \\frac{2}{3} + (\\frac{8}{3} - 2 - (\\frac{1}{3} - 1)) = \\frac{2}{3} + \\frac{4}{3} = 2$."
+    },
+    {
+      "Id": "1775665153974_1",
+      "Type": "TF",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Gọi $V$ là thể tích của khối tròn xoay thu được khi quay hình phẳng giới hạn bởi các đường $y = \\sqrt{x}$, $y = 0$, $x = 0$ và $x = 4$ quanh trục $Ox$. Khi đó:",
+      "Options": {
+        "a": "Thể tích $V$ được tính bởi $V = \\pi \\int_0^4 (\\sqrt{x})^2 dx$.",
+        "b": "Công thức tính thể tích có thể viết lại là $V = \\pi \\int_0^4 x dx$.",
+        "c": "Giá trị của $V$ bằng $8\\pi$.",
+        "d": "Nếu quay hình phẳng trên quanh trục $Oy$ thì công thức tính thể tích không thay đổi."
+      },
+      "CorrectAnswer": "DDDS",
+      "Explain": "a) Đúng: Theo công thức $V = \\pi \\int_a^b f^2(x) dx$.\nb) Đúng: $(\\sqrt{x})^2 = x$.\nc) Đúng: $V = \\pi [\\frac{x^2}{2}]|_0^4 = \\pi \\cdot \\frac{16}{2} = 8\\pi$.\nd) Sai: Khi quay quanh trục $Oy$, công thức tính thể tích sẽ thay đổi (phải đưa về hàm $x = g(y)$)."
+    },
+    {
+      "Id": "1775665153974_2",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Xét hình phẳng giới hạn bởi đồ thị hai hàm số $y = \\sin x$, $y = \\cos x$ và hai đường thẳng $x = 0, x = \\frac{\\pi}{2}$. Gọi $S$ là diện tích hình phẳng này.",
+      "Options": {
+        "a": "Công thức tính diện tích là $S = \\int_0^{\\frac{\\pi}{2}} |\\sin x - \\cos x| dx$.",
+        "b": "Hai đồ thị hàm số cắt nhau tại điểm có hoành độ $x = \\frac{\\pi}{4}$ trên đoạn $[0, \\frac{\\pi}{2}]$.",
+        "c": "Ta có $S = \\int_0^{\\frac{\\pi}{4}} (\\sin x - \\cos x) dx + \\int_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}} (\\cos x - \\sin x) dx$.",
+        "d": "Giá trị của diện tích là $S = 2\\sqrt{2} - 2$."
+      },
+      "CorrectAnswer": "DDSD",
+      "Explain": "a) Đúng: Công thức tính diện tích giữa hai đường.\nb) Đúng: $\\sin x = \\cos x \\Leftrightarrow \\tan x = 1 \\Leftrightarrow x = \\frac{\\pi}{4}$.\nc) Sai: Trên $[0, \\frac{\\pi}{4}]$, $\\cos x \\ge \\sin x$ nên dấu phải là $(\\cos x - \\sin x)$.\nd) Đúng: $S = [\\sin x + \\cos x]|_0^{\\frac{\\pi}{4}} + [-\\cos x - \\sin x]|_{\\frac{\\pi}{4}}^{\\frac{\\pi}{2}} = (\\sqrt{2} - 1) + (-1 - (-\\sqrt{2})) = 2\\sqrt{2} - 2$."
+    },
+    {
+      "Id": "1775665153974_3",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho vật thể có đáy nằm trong mặt phẳng tọa độ $Oxy$ và giới hạn bởi hai đường thẳng $x = 0, x = 1$. Thiết diện của vật thể cắt bởi mặt phẳng vuông góc với trục $Ox$ tại điểm có hoành độ $x$ ($0 \\le x \\le 1$) là một hình vuông có diện tích $S(x) = x^2 e^x$. Gọi $V$ là thể tích vật thể.",
+      "Options": {
+        "a": "Thể tích vật thể được tính bởi $V = \\int_0^1 x^2 e^x dx$.",
+        "b": "Thể tích vật thể được tính bởi $V = \\pi \\int_0^1 (x^2 e^x)^2 dx$.",
+        "c": "Để tính tích phân $\\int_0^1 x^2 e^x dx$, ta chỉ cần sử dụng phương pháp đổi biến số.",
+        "d": "Giá trị của $V$ bằng $e - 2$."
+      },
+      "CorrectAnswer": "DSSD",
+      "Explain": "a) Đúng: Công thức tính thể tích vật thể khi biết diện tích thiết diện $S(x)$.\nb) Sai: Đây không phải là khối tròn xoay quanh trục $Ox$.\nc) Sai: Phải sử dụng phương pháp tích phân từng phần hai lần.\nd) Đúng: $\\int x^2 e^x dx = (x^2 - 2x + 2)e^x$. Do đó $V = (1-2+2)e^1 - (0-0+2)e^0 = e - 2$."
+    },
+    {
+      "Id": "1775665153974_4",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hình phẳng $(D)$ giới hạn bởi đường cong $y = x^2$ và đường thẳng $y = 2x$.",
+      "Options": {
+        "a": "Hoành độ giao điểm của hai đường là $x = 0$ và $x = 2$.",
+        "b": "Diện tích của hình phẳng $(D)$ là $S = \\int_0^2 (2x - x^2) dx$.",
+        "c": "Giá trị diện tích $S = \\frac{4}{3}$.",
+        "d": "Thể tích khối tròn xoay tạo thành khi quay $(D)$ quanh trục $Ox$ là $V = \\pi \\int_0^2 (2x - x^2)^2 dx$."
+      },
+      "CorrectAnswer": "DDDS",
+      "Explain": "a) Đúng: $x^2 = 2x \\Leftrightarrow x = 0, x = 2$.\nb) Đúng: Trên $[0, 2]$, $2x \\ge x^2$.\nc) Đúng: $S = [x^2 - \\frac{x^3}{3}]|_0^2 = 4 - \\frac{8}{3} = \\frac{4}{3}$.\nd) Sai: Công thức đúng phải là $V = \\pi \\int_0^2 |(2x)^2 - (x^2)^2| dx = \\pi \\int_0^2 (4x^2 - x^4) dx$."
+    },
+    {
+      "Id": "1775665153974_5",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = \\ln x$, trục hoành và đường thẳng $x = e$.",
+      "CorrectAnswer": "1",
+      "Explain": "Phương trình hoành độ giao điểm của $y = \\ln x$ và trục hoành ($y=0$) là $\\ln x = 0 \\Leftrightarrow x = 1$. Diện tích hình phẳng là $S = \\int_1^e |\\ln x| dx$. Vì $x \\in [1, e]$ nên $\\ln x \\ge 0$, do đó $S = \\int_1^e \\ln x dx$. Sử dụng tích phân từng phần: đặt $u = \\ln x, dv = dx \\Rightarrow du = \\frac{1}{x}dx, v = x$. Ta có $S = (x \\ln x)|_1^e - \\int_1^e 1 dx = (e \\ln e - 1 \\ln 1) - (e - 1) = e - e + 1 = 1$."
+    },
+    {
+      "Id": "1775665283962_0",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = x^2 - 1$, trục hoành và hai đường thẳng $x = 0, x = 2$.",
+      "CorrectAnswer": "2",
+      "Explain": "Phương trình hoành độ giao điểm với trục hoành: $x^2 - 1 = 0 \\Leftrightarrow x = 1$ hoặc $x = -1$.\\nTrên đoạn $[0, 2]$, phương trình có nghiệm $x = 1$.\\nDiện tích hình phẳng là: $S = \\int_0^2 |x^2 - 1| dx = \\int_0^1 |x^2 - 1| dx + \\int_1^2 |x^2 - 1| dx$\\n$= \\int_0^1 (1 - x^2) dx + \\int_1^2 (x^2 - 1) dx$\\n$= (x - \\frac{x^3}{3})|_0^1 + (\\frac{x^3}{3} - x)|_1^2 = (1 - \\frac{1}{3}) + ((\\frac{8}{3} - 2) - (\\frac{1}{3} - 1)) = \\frac{2}{3} + \\frac{2}{3} + \\frac{2}{3} = 2$."
+    },
+    {
+      "Id": "1775665283962_1",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hình phẳng giới hạn bởi đường thẳng $y = 2x$, trục hoành và đường thẳng $x = 3$. Khi quay hình phẳng này quanh trục $Ox$, ta được một khối tròn xoay có thể tích là $V = k\\pi$. Tìm giá trị của $k$.",
+      "CorrectAnswer": "36",
+      "Explain": "Thể tích khối tròn xoay được tính theo công thức: $V = \\pi \\int_0^3 (2x)^2 dx = \\pi \\int_0^3 4x^2 dx$.\\nTa có: $\\int_0^3 4x^2 dx = [\\frac{4x^3}{3}]_0^3 = \\frac{4 \\cdot 27}{3} = 36$.\\nVậy $V = 36\\pi$, suy ra $k = 36$."
+    },
+    {
+      "Id": "1775665283962_2",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = \\sin x$, trục hoành và hai đường thẳng $x = 0, x = \\pi$.",
+      "CorrectAnswer": "2",
+      "Explain": "Trên đoạn $[0, \\pi]$, ta có $\\sin x \\ge 0$.\\nDiện tích hình phẳng là: $S = \\int_0^\\pi |\\sin x| dx = \\int_0^\\pi \\sin x dx$.\\n$S = [-\\cos x]_0^\\pi = -\\cos \\pi - (-\\cos 0) = -(-1) + 1 = 2$."
+    },
+    {
+      "Id": "1775665283962_3",
+      "Type": "SA",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = \\frac{1}{x}$, trục hoành và hai đường thẳng $x = 1, x = e$.",
+      "CorrectAnswer": "1",
+      "Explain": "Trên đoạn $[1, e]$, hàm số $y = \\frac{1}{x} > 0$.\\nDiện tích hình phẳng là: $S = \\int_1^e |\\frac{1}{x}| dx = \\int_1^e \\frac{1}{x} dx$.\\n$S = [\\ln |x|]_1^e = \\ln e - \\ln 1 = 1 - 0 = 1$."
+    },
+    {
+      "Id": "1775665283962_4",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích $S$ của hình phẳng giới hạn bởi hai đường cong $y = x^2$ và $y = x + 2$.",
+      "CorrectAnswer": "4.5",
+      "Explain": "Phương trình hoành độ giao điểm: $x^2 = x + 2 \\Leftrightarrow x^2 - x - 2 = 0 \\Leftrightarrow x = -1$ hoặc $x = 2$.\\nDiện tích hình phẳng là: $S = \\int_{-1}^2 |x^2 - x - 2| dx$.\\nVì $x^2 - x - 2 \\le 0$ với mọi $x \\in [-1, 2]$ nên:\\n$S = \\int_{-1}^2 (x + 2 - x^2) dx = [\\frac{x^2}{2} + 2x - \\frac{x^3}{3}]_{-1}^2$\\n$= (2 + 4 - \\frac{8}{3}) - (\\frac{1}{2} - 2 + \\frac{1}{3}) = (6 - \\frac{8}{3}) - (\\frac{5}{6} - 2) = \\frac{10}{3} + \\frac{7}{6} = \\frac{20+7}{6} = \\frac{27}{6} = 4.5$."
+    },
+    {
+      "Id": "1775665283962_5",
+      "Type": "LA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Tính diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = x^2 - 4x + 3$ và đường thẳng $y = x - 1$.",
+      "Explain": "1. Tìm hoành độ giao điểm:\\nPhương trình: $x^2 - 4x + 3 = x - 1 \\Leftrightarrow x^2 - 5x + 4 = 0 \\Leftrightarrow x = 1$ hoặc $x = 4$.\\n2. Xác định công thức tính diện tích:\\nDiện tích $S = \\int_1^4 |(x^2 - 4x + 3) - (x - 1)| dx = \\int_1^4 |x^2 - 5x + 4| dx$.\\n3. Tính tích phân:\\nTrên đoạn $[1, 4]$, biểu thức $x^2 - 5x + 4 \\le 0$.\\n$S = \\int_1^4 (5x - x^2 - 4) dx = [\\frac{5x^2}{2} - \\frac{x^3}{3} - 4x]_1^4$.\\n$S = (\\frac{5 \\cdot 16}{2} - \\frac{64}{3} - 16) - (\\frac{5}{2} - \\frac{1}{3} - 4)$\\n$S = (40 - \\frac{64}{3} - 16) - (\\frac{15 - 2 - 24}{6}) = (24 - \\frac{64}{3}) - (-\\frac{11}{6})$\\n$S = \\frac{72 - 64}{3} + \\frac{11}{6} = \\frac{8}{3} + \\frac{11}{6} = \\frac{16 + 11}{6} = \\frac{27}{6} = 4.5$."
+    },
+    {
+      "Id": "1775665283962_6",
+      "Type": "LA",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Cho hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = \\sqrt{x} e^x$, trục hoành và đường thẳng $x = 1$. Tính thể tích $V$ của khối tròn xoay thu được khi quay hình $(H)$ xung quanh trục $Ox$.",
+      "Explain": "1. Xác định cận tích phân:\\nHình phẳng giới hạn bởi $y = \\sqrt{x} e^x$, $y = 0$, $x = 0$ (từ điều kiện xác định của $\\sqrt{x}$) và $x = 1$.\\n2. Công thức thể tích:\\n$V = \\pi \\int_0^1 (\\sqrt{x} e^x)^2 dx = \\pi \\int_0^1 x e^{2x} dx$.\\n3. Tính tích phân bằng phương pháp từng phần:\\nĐặt $u = x \\Rightarrow du = dx$.\\nĐặt $dv = e^{2x} dx \\Rightarrow v = \\frac{1}{2} e^{2x}$.\\n$I = \\int_0^1 x e^{2x} dx = [\\frac{1}{2} x e^{2x}]_0^1 - \\int_0^1 \\frac{1}{2} e^{2x} dx$\\n$I = (\\frac{1}{2} e^2 - 0) - [\\frac{1}{4} e^{2x}]_0^1 = \\frac{1}{2} e^2 - (\\frac{1}{4} e^2 - \\frac{1}{4}) = \\frac{1}{4} e^2 + \\frac{1}{4}$.\\n4. Kết luận:\\n$V = \\pi I = \\frac{\\pi(e^2 + 1)}{4}$."
+    },
+    {
+      "Id": "Q001",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Xác suất có điều kiện",
+      "Topic": "Công thức xác suất toàn phần",
+      "Question": "Cho hai biến cố A và B với $P(B)=0,8$, $P(A|B)=0,7$, $P(A|\\overline{B})=0,45$. Tính $P(A)$.",
+      "Options": {
+        "A": "0,25",
+        "B": "0,65",
+        "C": "0,55",
+        "D": "0,5"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Theo công thức xác suất toàn phần: $P(A) = P(A|B)P(B) + P(A|\\overline{B})P(\\overline{B}) = 0,7 \\cdot 0,8 + 0,45 \\cdot (1 - 0,8) = 0,56 + 0,45 \\cdot 0,2 = 0,56 + 0,09 = 0,65$."
+    },
+    {
+      "Id": "Q002",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Xác suất có điều kiện",
+      "Topic": "Công thức xác suất toàn phần",
+      "Question": "Cho A, B là hai biến cố. Biết $P(B)=0,2.$ Nếu B không xảy ra thì tỉ lệ A xảy ra là 2\\%. Nếu B xảy ra thì tỉ lệ A xảy ra 4\\%. Xác suất của biến cố A là bao nhiêu?",
+      "Options": {
+        "A": "18",
+        "B": "36",
+        "C": "28",
+        "D": "24"
+      },
+      "CorrectAnswer": "D",
+      "Explain": "Ta có $P(B) = 0,2 \\Rightarrow P(\\overline{B}) = 0,8$. Theo giả thiết: $P(A|\\overline{B}) = 0,02$ và $P(A|B) = 0,04$. \nÁp dụng công thức xác suất toàn phần: $P(A) = P(A|B)P(B) + P(A|\\overline{B})P(\\overline{B}) = 0,04 \\cdot 0,2 + 0,02 \\cdot 0,8 = 0,008 + 0,016 = 0,024$."
+    },
+    {
+      "Id": "Q003",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Phương trình mặt phẳng",
+      "Question": "Trong không gian Oxyz, cho mặt phẳng (P): $x+y-z+1=0$. Điểm nào sau đây thuộc mặt phẳng (P)?",
+      "Options": {
+        "A": "$A(1;1;3)$",
+        "B": "$B(1;1;-3)$",
+        "C": "$C(3;1;1)$",
+        "D": "$D(-1;-1;3)$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Thay tọa độ điểm $A(1;1;3)$ vào phương trình mặt phẳng (P) ta có: $1+1-3+1=0$ (luôn đúng). Vậy $A \\in (P)$."
+    },
+    {
+      "Id": "Q004",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Phương trình mặt phẳng",
+      "Question": "Trong không gian với hệ tọa độ $(Oxyz)$, cho ba điểm $A(0;2;1)$, $B(3;0;1)$, $C(1;0;0)$. Phương trình mặt phẳng $(ABC)$ là",
+      "Options": {
+        "A": "$2x-3y-4z+2=0$",
+        "B": "$4x+6y-8z+2=0$",
+        "C": "$2x+3y-4z-2=0$",
+        "D": "$2x-3y-4z-2=0$"
+      },
+      "CorrectAnswer": "C",
+      "Explain": "Ta có $\\overrightarrow{AB} = (3; -2; 0)$ và $\\overrightarrow{AC} = (1; -2; -1)$. \nVectơ pháp tuyến của mặt phẳng $(ABC)$ là $\\overrightarrow{n} = [\\overrightarrow{AB}, \\overrightarrow{AC}] = (2; 3; -4)$. \nMặt phẳng đi qua $A(0; 2; 1)$ có phương trình: $2(x-0) + 3(y-2) - 4(z-1) = 0 \\Leftrightarrow 2x + 3y - 4z - 2 = 0$."
+    },
+    {
+      "Id": "Q005",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Phương trình mặt phẳng",
+      "Question": "Trong không gian với hệ tọa độ Oxyz, mặt phẳng đi qua điểm $A(2;-3;-2)$ và song song với mặt phẳng $(Oxz)$ có phương trình là",
+      "Options": {
+        "A": "$x+z=0$",
+        "B": "$y+3=0$",
+        "C": "$y-3=0$",
+        "D": "$x-z=0$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Mặt phẳng $(Oxz)$ có phương trình $y=0$. \nMặt phẳng song song với $(Oxz)$ có dạng $y=k$. Vì mặt phẳng đi qua $A(2; -3; -2)$ nên $y = -3 \\Leftrightarrow y + 3 = 0$."
+    },
+    {
+      "Id": "Q006",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Phương trình mặt phẳng",
+      "Question": "Trong không gian với hệ tọa độ Oxyz, cho mặt phẳng $(P):x-2y+z-5=0$. Điểm nào dưới đây thuộc (P)?",
+      "Options": {
+        "A": "$P(0;0;-5)$",
+        "B": "$M(1;1;6)$",
+        "C": "$Q(2;-1;5)$",
+        "D": "$N(-5;0;0)$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Thay tọa độ điểm $M(1;1;6)$ vào phương trình $(P)$: $1 - 2(1) + 6 - 5 = 0$ (thỏa mãn). Vậy điểm M thuộc (P)."
+    },
+    {
+      "Id": "Q007",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Khoảng cách trong không gian",
+      "Question": "Trong không gian Oxyz, cho điểm $M(1;0;1)$ và mặt phẳng (P): $2x + y + 2z + 5 = 0$. Khoảng cách từ điểm M đến mặt phẳng (P) là :",
+      "Options": {
+        "A": "$3\\sqrt{2}$",
+        "B": "3",
+        "C": "$\\dfrac{9\\sqrt{2}}{2}$",
+        "D": "$\\sqrt{3}$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Khoảng cách $d(M, (P)) = \\dfrac{|2(1) + 0 + 2(1) + 5|}{\\sqrt{2^2 + 1^2 + 2^2}} = \\dfrac{|9|}{\\sqrt{9}} = 3$."
+    },
+    {
+      "Id": "Q008",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Khoảng cách trong không gian",
+      "Question": "Trong không gian với hệ trục tọa độ Oxyz, khoảng cách từ điểm $M(0;3;-1)$ đến mặt phẳng ($\\alpha$): $2x+y-2z-2=0$ bằng",
+      "Options": {
+        "A": "1",
+        "B": "$\\dfrac{4}{3}$",
+        "C": "$\\dfrac{1}{3}$",
+        "D": "3"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Khoảng cách $d(M, (\\alpha)) = \\dfrac{|2(0) + 3 - 2(-1) - 2|}{\\sqrt{2^2 + 1^2 + (-2)^2}} = \\dfrac{|3 + 2 - 2|}{\\sqrt{9}} = \\dfrac{3}{3} = 1$."
+    },
+    {
+      "Id": "Q009",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Phương trình đường thẳng",
+      "Question": "Trong không gian Oxyz, cho đường thẳng $\\Delta:\\begin{cases}x=2+3t\\\\ y=-1+t\\\\ z=5-2t\\end{cases} (t\\in\\mathbb{R})$. Trong các điểm sau đây, điểm nào thuộc đường thẳng $\\Delta$?",
+      "Options": {
+        "A": "$M(11;2;4)$",
+        "B": "$N(5;0;3)$",
+        "C": "$P(10;3;-3)$",
+        "D": "$Q(8;-3;1)$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Thay $t=1$ vào phương trình tham số của $\\Delta$ ta được: $x=2+3=5$; $y=-1+1=0$; $z=5-2=3$. Suy ra điểm $N(5;0;3)$ thuộc $\\Delta$."
+    },
+    {
+      "Id": "Q010",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Mặt cầu",
+      "Question": "Trong không gian Oxyz, phương trình $x^{2}+y^{2}+z^{2}-4x+2z-6y-2=0$ là phương trình của mặt cầu có tâm I. Xác định tọa độ tâm I",
+      "Options": {
+        "A": "$I(2;-1;3)$",
+        "B": "$I(2;3;-1)$",
+        "C": "$I(2;-3;1)$",
+        "D": "$I(2;1;-3)$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Phương trình mặt cầu có dạng $x^2+y^2+z^2-2ax-2by-2cz+d=0$. \nTừ phương trình đã cho ta có: $-2a=-4 \\Rightarrow a=2$; $-2b=-6 \\Rightarrow b=3$; $-2c=2 \\Rightarrow c=-1$. \nVậy tọa độ tâm là $I(2; 3; -1)$."
+    },
+    {
+      "Id": "Q011",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Mặt cầu",
+      "Question": "Trong không gian Oxyz, mặt cầu $(S)$ có phương trình: $(x-a)^{2}+y^{2}+(z-c)^{2}=16$ đi qua hai điểm O và $M(1;0;1)$. Tính $a+c$",
+      "Options": {
+        "A": "$a+c=4$",
+        "B": "$a+c=16$",
+        "C": "$a+c=1$",
+        "D": "$a+c=0$"
+      },
+      "CorrectAnswer": "C",
+      "Explain": "Mặt cầu đi qua $O(0;0;0)$ nên $(-a)^2 + 0^2 + (-c)^2 = 16 \\Leftrightarrow a^2 + c^2 = 16$. \nMặt cầu đi qua $M(1;0;1)$ nên $(1-a)^2 + 0^2 + (1-c)^2 = 16 \\Leftrightarrow 1 - 2a + a^2 + 1 - 2c + c^2 = 16$. \nThay $a^2 + c^2 = 16$ vào ta được $2 - 2(a+c) + 16 = 16 \\Leftrightarrow 2(a+c) = 2 \\Leftrightarrow a+c = 1$."
+    },
+    {
+      "Id": "Q012",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Mặt cầu",
+      "Question": "Phương trình mặt cầu tâm $I(1;2;3)$ và bán kính $R=3$ là",
+      "Options": {
+        "A": "$(x-1)^{2}+(y-2)^{2}+(z-3)^{2}=9$",
+        "B": "$(x-1)^{2}+(y-2)^{2}+(z-3)^{2}=3$",
+        "C": "$(x+1)^{2}+(y+2)^{2}+(z+3)^{2}=9$",
+        "D": "$x^{2}+y^{2}+z^{2}+2x+4y+6z+5=0.$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Phương trình mặt cầu có tâm $I(a; b; c)$ và bán kính $R$ là $(x-a)^2 + (y-b)^2 + (z-c)^2 = R^2$. \nThay số ta được: $(x-1)^2 + (y-2)^2 + (z-3)^2 = 9$."
+    },
+    {
+      "Id": "Q013",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Mặt cầu",
+      "Question": "Trong không gian Oxyz, phương trình mặt cầu có tâm $I(2;-1;3)$ và đi qua điểm $A(1;2;-1)$ là",
+      "Options": {
+        "A": "$(x-2)^{2}+(y+1)^{2}+(z-3)^{2}=26$",
+        "B": "$(x+2)^{2}+(y-1)^{2}+(z+3)^{2}=26$",
+        "C": "$(x-1)^{2}+(y-2)^{2}+(z+1)^{2}=26$",
+        "D": "$(x-2)^{2}+(y+1)^{2}+(z-3)^{2}=\\sqrt{26}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Bán kính mặt cầu $R = IA = \\sqrt{(1-2)^2 + (2+1)^2 + (-1-3)^2} = \\sqrt{1 + 9 + 16} = \\sqrt{26}$. \nPhương trình mặt cầu: $(x-2)^2 + (y+1)^2 + (z-3)^2 = 26$."
+    },
+    {
+      "Id": "Q014",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Mặt cầu",
+      "Question": "Trong không gian với hệ trục toạ độ Oxyz, cho hai điểm $A(1;-2;3)$ và $B(5;4;7)$. Phương trình mặt cầu nhận AB làm đường kính là",
+      "Options": {
+        "A": "$(x-1)^{2}+(y+2)^{2}+(z-3)^{2}=17$",
+        "B": "$(x-3)^{2}+(y-1)^{2}+(z-5)^{2}=17$",
+        "C": "$(x-5)^{2}+(y-4)^{2}+(z-7)^{2}=17$",
+        "D": "$(x-6)^{2}+(y-2)^{2}+(z-10)^{2}=17$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Tâm $I$ của mặt cầu là trung điểm của $AB$, có tọa độ $I(\\dfrac{1+5}{2}; \\dfrac{-2+4}{2}; \\dfrac{3+7}{2}) = (3; 1; 5)$. \nBán kính $R = \\dfrac{AB}{2} = \\dfrac{\\sqrt{4^2 + 6^2 + 4^2}}{2} = \\dfrac{\\sqrt{68}}{2} = \\sqrt{17}$. \nPhương trình mặt cầu: $(x-3)^2 + (y-1)^2 + (z-5)^2 = 17$."
+    },
+    {
+      "Id": "Q015",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x)=3x^{2}+2x$. Trong các hàm số dưới đây, hàm số nào là một nguyên hàm của $f(x)$ trên R ?",
+      "Options": {
+        "A": "$F_{1}(x)=x^{3}+x^{2}-4$",
+        "B": "$F_{2}(x)=\\dfrac{x^{3}}{3}+\\dfrac{x^{2}}{2}$",
+        "C": "$F_{3}(x)=x^{3}-x^{2}+1$",
+        "D": "$F_{4}(x)=3x^{3}+x^{2}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Ta có $\\displaystyle \\int f(x)dx = \\int (3x^2 + 2x)dx = x^3 + x^2 + C$. \nTrong các đáp án, hàm số $F_1(x) = x^3 + x^2 - 4$ là một nguyên hàm (ứng với $C=-4$)."
+    },
+    {
+      "Id": "Q016",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x)=x-\\dfrac{1}{\\sqrt{x}}.$ Trong các hàm số dưới đây, hàm số nào là một nguyên hàm của $f(x)$ trên $(0;+\\infty)$?",
+      "Options": {
+        "A": "$F_{1}(x)=\\dfrac{x^{2}}{2}+\\sqrt{x}$",
+        "B": "$F_{2}(x)=\\dfrac{x^{2}}{2}-\\sqrt{x}$",
+        "C": "$F_{3}(x)=\\dfrac{x^{2}}{2}+2\\sqrt{x}$",
+        "D": "$F_{4}(x)=\\dfrac{x^{2}}{2}-2\\sqrt{x}$"
+      },
+      "CorrectAnswer": "D",
+      "Explain": "Ta có $\\displaystyle \\int (x - \\dfrac{1}{\\sqrt{x}}) dx = \\int (x - x^{-1/2}) dx = \\dfrac{x^2}{2} - \\dfrac{x^{1/2}}{1/2} + C = \\dfrac{x^2}{2} - 2\\sqrt{x} + C$. \nVới $C=0$, ta có $F_4(x) = \\dfrac{x^2}{2} - 2\\sqrt{x}$."
+    },
+    {
+      "Id": "Q017",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Nguyên hàm",
+      "Question": "Nguyên hàm $F(x)$ của hàm số $f(x)=\\dfrac{1}{3}x^{3}-2x^{2}+x-2024$ thỏa mãn $F(1)=-2024$ là",
+      "Options": {
+        "A": "$\\dfrac{1}{12}x^{4}-\\dfrac{2}{3}x^{3}+\\dfrac{1}{2}x^{2}-2024x+\\dfrac{5}{12}$",
+        "B": "$\\dfrac{1}{12}x^{4}-\\dfrac{2}{3}x^{3}+\\dfrac{1}{2}x^{2}-2024x+\\dfrac{1}{12}$",
+        "C": "$\\dfrac{1}{12}x^{4}-\\dfrac{2}{3}x^{3}+\\dfrac{1}{2}x^{2}-2024x-\\dfrac{1}{12}$",
+        "D": "$\\dfrac{1}{12}x^{4}-\\dfrac{2}{3}x^{3}+\\dfrac{1}{2}x^{2}-2024x-\\dfrac{5}{12}$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "$F(x) = \\displaystyle \\int (\\dfrac{1}{3}x^3 - 2x^2 + x - 2024)dx = \\dfrac{1}{12}x^4 - \\dfrac{2}{3}x^3 + \\dfrac{1}{2}x^2 - 2024x + C$. \nTa có $F(1) = \\dfrac{1}{12} - \\dfrac{2}{3} + \\dfrac{1}{2} - 2024 + C = -2024 \\Rightarrow \\dfrac{1}{12} - \\dfrac{8}{12} + \\dfrac{6}{12} + C = 0 \\Rightarrow -\\dfrac{1}{12} + C = 0 \\Rightarrow C = \\dfrac{1}{12}$. \nVậy $F(x) = \\dfrac{1}{12}x^4 - \\dfrac{2}{3}x^3 + \\dfrac{1}{2}x^2 - 2024x + \\dfrac{1}{12}$."
+    },
+    {
+      "Id": "Q018",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Tích phân",
+      "Question": "Giả sử $\\int_{0}^{9}f(x)dx=7$ và $\\int_{9}^{0}g(x)dx=1.$ Khi đó $I=\\int_{0}^{9}[2f(x)+3g(x)]dx$ bằng",
+      "Options": {
+        "A": "$I=11$",
+        "B": "$I=17$",
+        "C": "$I=23$",
+        "D": "$I=8$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Ta có $\\displaystyle \\int_{9}^{0} g(x)dx = 1 \\Rightarrow \\int_{0}^{9} g(x)dx = -1$. \nVậy $I = 2\\displaystyle \\int_{0}^{9} f(x)dx + 3\\int_{0}^{9} g(x)dx = 2(7) + 3(-1) = 14 - 3 = 11$."
+    },
+    {
+      "Id": "Q019",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Ứng dụng tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi các đường cong $y=x^{3}-6x$ và $y=x^{2}$ bằng",
+      "Options": {
+        "A": "$\\dfrac{81}{4}$",
+        "B": "$\\dfrac{16}{3}$",
+        "C": "$\\dfrac{63}{4}$",
+        "D": "$\\dfrac{253}{12}$"
+      },
+      "CorrectAnswer": "D",
+      "Explain": "Phương trình hoành độ giao điểm: $x^3 - 6x = x^2 \\Leftrightarrow x^3 - x^2 - 6x = 0 \\Leftrightarrow x(x^2 - x - 6) = 0 \\Leftrightarrow x=0, x=3, x=-2$. \nDiện tích $S = \\displaystyle \\int_{-2}^{0} |x^3 - x^2 - 6x|dx + \\int_{0}^{3} |x^3 - x^2 - 6x|dx$. \nTrền $[-2; 0]$, $x^3 - x^2 - 6x \\ge 0 \\Rightarrow \\int_{-2}^{0} (x^3 - x^2 - 6x)dx = (\\dfrac{x^4}{4} - \\dfrac{x^3}{3} - 3x^2)\\Big|_{-2}^{0} = 0 - (4 + \\dfrac{8}{3} - 12) = \\dfrac{16}{3}$. \nTrên $[0; 3]$, $x^3 - x^2 - 6x \\le 0 \\Rightarrow \\int_{0}^{3} -(x^3 - x^2 - 6x)dx = -(\\dfrac{x^4}{4} - \\dfrac{x^3}{3} - 3x^2)\\Big|_{0}^{3} = -(\\dfrac{81}{4} - 9 - 27) = -(-\\dfrac{63}{4}) = \\dfrac{63}{4}$. \nTổng diện tích $S = \\dfrac{16}{3} + \\dfrac{63}{4} = \\dfrac{64+189}{12} = \\dfrac{253}{12}$."
+    },
+    {
+      "Id": "Q020",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Ứng dụng tích phân",
+      "Question": "Tính diện tích S hình phẳng (H) giới hạn bởi đường cong $y=-x^{3}+12x$ và $y=-x^{2}$",
+      "Options": {
+        "A": "$S=\\dfrac{937}{12}$",
+        "B": "$S=\\dfrac{343}{12}$",
+        "C": "$S=\\dfrac{397}{4}$",
+        "D": "$S=\\dfrac{793}{4}$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Phương trình hoành độ giao điểm: $-x^3 + 12x = -x^2 \\Leftrightarrow x^3 - x^2 - 12x = 0 \\Leftrightarrow x(x-4)(x+3) = 0 \\Leftrightarrow x=-3, x=0, x=4$. \nDiện tích $S = \\displaystyle \\int_{-3}^{0} |x^3 - x^2 - 12x| dx + \\int_{0}^{4} |x^3 - x^2 - 12x| dx$. \nTrên $[-3; 0]$: $S_1 = \\int_{-3}^{0} (x^3 - x^2 - 12x)dx = [\\dfrac{x^4}{4} - \\dfrac{x^3}{3} - 6x^2]_{-3}^{0} = 0 - (\\dfrac{81}{4} + 9 - 54) = \\dfrac{99}{4}$. \nTrên $[0; 4]$: $S_2 = \\int_{0}^{4} (-x^3 + x^2 + 12x)dx = [-\\dfrac{x^4}{4} + \\dfrac{x^3}{3} + 6x^2]_{0}^{4} = -64 + \\dfrac{64}{3} + 96 = \\dfrac{160}{3}$. \nTổng $S = \\dfrac{99}{4} + \\dfrac{160}{3} = \\dfrac{297}{12} + \\dfrac{640}{12} = \\dfrac{937}{12}."
+    },
+    {
+      "Id": "Q021",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Ứng dụng tích phân",
+      "Question": "Diện tích hình phẳng S giới hạn bởi các đường thẳng $y=x^{2}-x,$ $y=0$, $x=0,$ $x=2$ được tính bởi công thức nào sau đây?",
+      "Options": {
+        "A": "$S=\\displaystyle \\int_{0}^{2}(x-x^{2})dx.$",
+        "B": "$S=\\displaystyle \\int_{1}^{2}(x^{2}-x)dx-\\int_{0}^{1}(x^{2}-x)dx.$",
+        "C": "$S=\\displaystyle \\int_{0}^{1}(x^{2}-x)dx+\\int_{1}^{2}(x^{2}-x)dx.$",
+        "D": "$S=\\displaystyle \\int_{0}^{2}(x^{2}-x)dx.$"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "Nghiệm của $x^2 - x = 0$ là $x=0$ và $x=1$. \nTrên $[0; 1]$, $x^2 - x < 0$. Trên $[1; 2]$, $x^2 - x > 0$. \nVậy $S = \\displaystyle \\int_{0}^{1} |x^2-x|dx + \\int_{1}^{2} |x^2-x|dx = -\\int_{0}^{1} (x^2-x)dx + \\int_{1}^{2} (x^2-x)dx$, ứng với đáp án B."
+    },
+    {
+      "Id": "Q022",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Ứng dụng tích phân",
+      "Question": "Diện tích hình phẳng giới hạn bởi đồ thị của các hàm số $y=x^{2}$, $y=x$ và các đường thẳng $x=0$, $x=1$ bằng",
+      "Options": {
+        "A": "$\\displaystyle \\int_{-1}^{0}|x^{2}-x|dx$",
+        "B": "$\\displaystyle \\int_{0}^{1}|x^{2}+x|dx.$",
+        "C": "$\\displaystyle \\int_{-1}^{0}|x^{2}+x|dx$",
+        "D": "$\\displaystyle \\int_{0}^{1}|x^{2}-x|dx.$"
+      },
+      "CorrectAnswer": "D",
+      "Explain": "Theo định nghĩa, diện tích hình phẳng giới hạn bởi hai đồ thị $y=f(x)$, $y=g(x)$ và hai đường thẳng $x=a, x=b$ là $S = \\displaystyle \\int_{a}^{b} |f(x) - g(x)| dx$. \nỞ đây ta có: $S = \\displaystyle \\int_{0}^{1} |x^2 - x| dx$."
+    },
+    {
+      "Id": "Q023",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Xác suất có điều kiện",
+      "Topic": "Xác suất có điều kiện và công thức Bayes",
+      "Question": "Nghiên cứu số bệnh nhân trong một viện bỏng, thấy rằng có 2 nguyên nhân gây ra bỏng là bỏng nhiệt và bỏng do hóa chất. Bỏng nhiệt chiếm 70\\% số bệnh nhân và bỏng do hóa chất là 30\\%. Trong những bệnh nhân bị bỏng nhiệt thì có 30\\% bị biến chứng, trong những bệnh nhân bị bỏng hóa chất thì có 50\\% bị biến chứng. Rút ngẫu nhiên một bệnh án. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "Xác suất của bỏng nhiệt bị biến chứng là 0,3.",
+        "b": "Xác suất của bỏng hóa chất bị biến chứng là 0,5.",
+        "c": "Xác suất của bệnh án bị biến chứng là 32\\%.",
+        "d": "Biết rằng bệnh án rút ra bị biến chứng, xác suất bệnh án đó do bỏng nhiệt là $\\dfrac{7}{12}.$"
+      },
+      "CorrectAnswer": "SSSD",
+      "Explain": "Gọi N là biến cố \"bỏng nhiệt\", H là biến cố \"bỏng hóa chất\", B là \"bị biến chứng\". Ta có $P(N)=0,7; P(H)=0,3; P(B|N)=0,3; P(B|H)=0,5$.\n- Ý a: \"Xác suất của bỏng nhiệt bị biến chứng\" (Xác suất chọn được người vừa bỏng nhiệt vừa biến chứng) là $P(N \\cap B) = P(N)P(B|N) = 0,7 \\cdot 0,3 = 0,21 \\neq 0,3 \\Rightarrow$ Sai.\n- Ý b: Tương tự $P(H \\cap B) = P(H)P(B|H) = 0,3 \\cdot 0,5 = 0,15 \\neq 0,5 \\Rightarrow$ Sai.\n- Ý c: Xác suất bị biến chứng $P(B) = P(N)P(B|N) + P(H)P(B|H) = 0,21 + 0,15 = 0,36 = 36\\% \\neq 32\\% \\Rightarrow$ Sai.\n- Ý d: Theo công thức Bayes: $P(N|B) = \\dfrac{P(N \\cap B)}{P(B)} = \\dfrac{0,21}{0,36} = \\dfrac{21}{36} = \\dfrac{7}{12} \\Rightarrow$ Đúng."
+    },
+    {
+      "Id": "Q024",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Xác suất có điều kiện",
+      "Topic": "Công thức xác suất toàn phần",
+      "Question": "Một cửa hàng chỉ bán hai loại điện thoại là Samsung và Iphone. Tỷ lệ khách hàng mua điện thoại Samsung là 75\\%. Trong số các khách hàng mua điện thoại Samsung thì có 60\\% mua kèm ốp điện thoại. Tỷ lệ khách hàng mua điện thoại Iphone kèm ốp điện thoại trong số những khách hàng mua điện thoại Iphone là 30\\%. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "Xác suất một khách hàng mua điện thoại Samsung là 0,75.",
+        "b": "Xác suất để một khách hàng mua điện thoại Iphone là 0,15.",
+        "c": "Xác suất để một khách hàng mua ốp điện thoại biết rằng khách hàng đó đã mua điện thoại Samsung là 0,6, xác suất để một khách hàng mua ốp điện thoại biết rằng khách hàng đó đã mua Iphone là 0,3.",
+        "d": "Xác suất một khách hàng mua điện thoại kèm ốp là 0,525."
+      },
+      "CorrectAnswer": "DSDD",
+      "Explain": "Gọi S là biến cố \"mua Samsung\", I là \"mua Iphone\", O là \"mua ốp\".\n- Ý a: $P(S) = 0,75$. Đúng.\n- Ý b: $P(I) = 1 - P(S) = 0,25$. Phát biểu nói là 0,15. Sai.\n- Ý c: Theo giả thiết $P(O|S) = 0,6$ và $P(O|I) = 0,3$. Đúng.\n- Ý d: $P(O) = P(S)P(O|S) + P(I)P(O|I) = 0,75 \\cdot 0,6 + 0,25 \\cdot 0,3 = 0,45 + 0,075 = 0,525$. Đúng."
+    },
+    {
+      "Id": "Q025",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Mặt phẳng và Khoảng cách",
+      "Question": "Trong không gian Oxyz cho ba điểm $A(1;2;0)$, $B(1;0;2)$, $C(2;1;3)$, và mặt phẳng (P): $x-y+2z+7=0$. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "Mặt phẳng (ABC) có một vectơ pháp tuyến là (2;1;1).",
+        "b": "Mặt phẳng (ABC) đi qua điểm $M(3;1;5)$.",
+        "c": "Mặt phẳng (ABC) vuông góc với mặt phẳng (P).",
+        "d": "Khoảng cách từ điểm A đến mặt phẳng (P) bằng 6."
+      },
+      "CorrectAnswer": "SDSS",
+      "Explain": "Ta có $\\overrightarrow{AB} = (0; -2; 2)$ và $\\overrightarrow{AC} = (1; -1; 3)$. \nVectơ pháp tuyến của (ABC): $\\overrightarrow{n} = [\\overrightarrow{AB}, \\overrightarrow{AC}] = (-4; 2; 2)$. Chọn vectơ pháp tuyến $\\overrightarrow{n'} = (2; -1; -1)$. \n- Ý a: Vectơ (2; 1; 1) không cùng phương với (-4; 2; 2). Sai.\n- Ý b: Mặt phẳng (ABC) đi qua A(1; 2; 0) có phương trình: $2(x-1) - 1(y-2) - 1(z-0) = 0 \\Leftrightarrow 2x - y - z = 0$. Thay M(3; 1; 5) vào: $2(3) - 1 - 5 = 0$ (Đúng). Vậy (ABC) đi qua M. Đúng.\n- Ý c: $\\overrightarrow{n_{ABC}} \\cdot \\overrightarrow{n_P} = 2(1) + (-1)(-1) + (-1)(2) = 2 + 1 - 2 = 1 \\neq 0$. Hai mặt phẳng không vuông góc. Sai.\n- Ý d: Khoảng cách $d(A, (P)) = \\dfrac{|1 - 2 + 2(0) + 7|}{\\sqrt{1^2 + (-1)^2 + 2^2}} = \\dfrac{6}{\\sqrt{6}} = \\sqrt{6}$. Sai."
+    },
+    {
+      "Id": "Q026",
+      "Type": "TF",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Mặt cầu",
+      "Question": "Trong không gian với hệ tọa độ Oxyz, cho $A(0;1;1)$, $B(1;0;-3)$, $C(-1;-2;-3)$ và mặt cầu (S) có phương trình $x^{2}+y^{2}+z^{2}-2x+2z-2=0$. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "Mặt cầu (S) có bán kính $R=2$.",
+        "b": "Mặt phẳng (ABC) có phương trình $2x-2y+z-1=0$.",
+        "c": "Mặt phẳng (ABC) cắt mặt cầu (S) theo một đường tròn có bán kính bằng $\\dfrac{4\\sqrt{2}}{3}$.",
+        "d": "Điểm $D(a;b;c)$ thuộc mặt cầu (S) sao cho thể tích tứ diện ABCD lớn nhất. Khi đó, $a+b+c=\\dfrac{2}{3}$."
+      },
+      "CorrectAnswer": "DSDD",
+      "Explain": "Mặt cầu (S) có tâm $I(1; 0; -1)$, bán kính $R = \\sqrt{1^2+0^2+(-1)^2-(-2)} = 2$. Ý a đúng. \nTa có $\\overrightarrow{AB} = (1; -1; -4)$, $\\overrightarrow{AC} = (-1; -3; -4)$. $\\overrightarrow{n} = [\\overrightarrow{AB}, \\overrightarrow{AC}] = (-8; 8; -4)$, chọn $\\overrightarrow{n} = (2; -2; 1)$. Phương trình (ABC): $2(x-0) - 2(y-1) + 1(z-1) = 0 \\Leftrightarrow 2x - 2y + z + 1 = 0$. Ý b sai.\nKhoảng cách từ tâm $I$ đến (ABC): $d = \\dfrac{|2(1) - 2(0) - 1 + 1|}{\\sqrt{2^2+(-2)^2+1^2}} = \\dfrac{2}{3}$. Bán kính đường tròn giao tuyến $r = \\sqrt{R^2 - d^2} = \\sqrt{4 - 4/9} = \\dfrac{4\\sqrt{2}}{3}$. Ý c đúng.\nThể tích lớn nhất khi D thuộc (S) có khoảng cách lớn nhất đến (ABC). Phương trình đường thẳng đi qua I vuông góc với (ABC): $x=1+2t; y=-2t; z=-1+t$. Thay vào (S) ta được $t = \\pm \\dfrac{2}{3}$. Giao điểm $D_1(\\dfrac{7}{3}; -\\dfrac{4}{3}; -\\dfrac{1}{3})$ có $d=8/3$, $D_2(-1/3; 4/3; -5/3)$ có $d=4/3$. Suy ra max tại $D(\\dfrac{7}{3}; -\\dfrac{4}{3}; -\\dfrac{1}{3})$. Khi đó $a+b+c = 7/3 - 4/3 - 1/3 = 2/3$. Ý d đúng."
+    },
+    {
+      "Id": "Q027",
+      "Type": "TF",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Ứng dụng tích phân",
+      "Question": "Cho hàm số $y=x^{3}-2x^{2}-3x+4$ có đồ thị (C) và đường thẳng (d): $y=2x-2$. Xét tính đúng sai của các khẳng định sau: \n[Hình ảnh vẽ một đồ thị hàm số bậc 3 cắt một đường thẳng]",
+      "Options": {
+        "a": "Đường thẳng d cắt đồ thị (C) tại ba điểm $A(-2;-6)$, $B(1;0)$, $C(3;4)$.",
+        "b": "Diện tích hình phẳng giới hạn bởi đồ thị (C), trục hoành, đường thẳng $x=-1$, $x=2$ bằng $\\dfrac{21}{4}$.",
+        "c": "Diện tích hình phẳng giới hạn bởi đồ thị (C) và đường thẳng d bằng $\\dfrac{253}{12}$.",
+        "d": "Biết đường thẳng d cắt đồ thị (C) thành hai miền $S_{1}$ và $S_{2}$. Khi đó tỉ số $\\dfrac{S_{1}}{S_{2}}=\\dfrac{63}{16}$."
+      },
+      "CorrectAnswer": "DSDS",
+      "Explain": "Phương trình hoành độ giao điểm: $x^3-2x^2-3x+4 = 2x-2 \\Leftrightarrow x^3-2x^2-5x+6 = 0 \\Leftrightarrow x=-2; x=1; x=3$. Tung độ tương ứng $y=-6; y=0; y=4$. Ý a đúng.\nDiện tích hình phẳng giới hạn bởi (C) và Ox trên $[-1; 2]$: Giải PT $x^3-2x^2-3x+4=0$ trên $[-1; 2]$ có nghiệm $x=1$. $S = \\displaystyle \\int_{-1}^{1}(x^3-2x^2-3x+4)dx + \\int_{1}^{2}|x^3-2x^2-3x+4|dx = \\dfrac{20}{3} + \\dfrac{17}{12} = \\dfrac{97}{12} \\neq \\dfrac{21}{4}$. Ý b sai.\nDiện tích giới hạn bởi (C) và d: $S = \\displaystyle \\int_{-2}^{1} (x^3-2x^2-5x+6)dx + \\int_{1}^{3} -(x^3-2x^2-5x+6)dx = S_1 + S_2$. $S_1 = \\dfrac{63}{4}$, $S_2 = \\dfrac{16}{3}$. Tổng diện tích là $S = \\dfrac{63}{4} + \\dfrac{16}{3} = \\dfrac{253}{12}$. Ý c đúng.\nTỉ số $\\dfrac{S_1}{S_2} = \\dfrac{63/4}{16/3} = \\dfrac{189}{64} \\neq \\dfrac{63}{16}$. Ý d sai."
+    },
+    {
+      "Id": "Q028",
+      "Type": "TF",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Nguyên hàm",
+      "Question": "Cho hàm số $f(x)=4x^{3}-6x$. Biết $F(x)$ là một nguyên hàm của $f(x)$ và $F(0)=2$. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "$F(x)=f^{\\prime}(x)$.",
+        "b": "$F^{\\prime}(x)=f(x)$.",
+        "c": "$F(x)=x^{4}-3x^{2}+2$.",
+        "d": "$F(1)=3$."
+      },
+      "CorrectAnswer": "SDDS",
+      "Explain": "Vì F(x) là một nguyên hàm của f(x) nên theo định nghĩa ta có $F'(x) = f(x)$. Ý b đúng và ý a sai.\nTa có $F(x) = \\displaystyle \\int (4x^3 - 6x)dx = x^4 - 3x^2 + C$. Do $F(0) = 2 \\Rightarrow C = 2$. Vậy $F(x) = x^4 - 3x^2 + 2$. Ý c đúng.\nTừ đó $F(1) = 1^4 - 3(1^2) + 2 = 1 - 3 + 2 = 0 \\neq 3$. Ý d sai."
+    },
+    {
+      "Id": "Q029",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Xác suất có điều kiện",
+      "Topic": "Công thức xác suất toàn phần",
+      "Question": "Số khán giả đến xem buổi biểu diễn âm nhạc ngoài trời phụ thuộc vào thời tiết. Giả sử, nếu trời không mưa thì xác suất để bán hết vé là 0,85; còn nếu trời mưa thì xác suất để bán hết vé là 0,45. Dự báo thời tiết cho thấy nếu xác suất để trời mưa vào buổi biểu diễn là 0,6. Tính xác suất để nhà tổ chức sự kiện bán hết vé.",
+      "CorrectAnswer": "0,61",
+      "Explain": "Gọi M là biến cố \"trời mưa\", $\\overline{M}$ là biến cố \"trời không mưa\". Theo giả thiết, $P(M) = 0,6 \\Rightarrow P(\\overline{M}) = 0,4$. \nGọi V là biến cố \"bán hết vé\". Ta có $P(V|M) = 0,45$ và $P(V|\\overline{M}) = 0,85$. \nÁp dụng công thức xác suất toàn phần: $P(V) = P(M)P(V|M) + P(\\overline{M})P(V|\\overline{M}) = 0,6 \\cdot 0,45 + 0,4 \\cdot 0,85 = 0,27 + 0,34 = 0,61$."
+    },
+    {
+      "Id": "Q030",
+      "Type": "SA",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Xác suất",
+      "Topic": "Tính xác suất",
+      "Question": "Tại một địa phương có 500 người cao tuổi, bao gồm 260 nam và 240 nữ. Trong đó nhóm người cao tuổi nam và nữ lần lượt có 40\\% và 55\\% bị bệnh tiểu đường. Chọn ngẫu nhiên một người. Xác suất để chọn được một người không bị bệnh tiểu đường là bao nhiêu? (làm tròn kết quả đến chữ số hàng phần trăm)",
+      "CorrectAnswer": "0,53",
+      "Explain": "Số nam không mắc bệnh là: $260 \\cdot (100\\% - 40\\%) = 260 \\cdot 0,6 = 156$ người. \nSố nữ không mắc bệnh là: $240 \\cdot (100\\% - 55\\%) = 240 \\cdot 0,45 = 108$ người. \nTổng số người không mắc bệnh tiểu đường là: $156 + 108 = 264$ người. \nXác suất để chọn được một người không mắc bệnh là $P = \\dfrac{264}{500} = 0,528 \\approx 0,53$."
+    },
+    {
+      "Id": "Q031",
+      "Type": "SA",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Hình bên dưới là mặt cắt dọc của một chiếc cầu bê tông (phần tô đậm, các đơn vị đều đo bằng mét). Biết chiều rộng của cầu bằng 9m. Thể tích bê tông ít nhất cần để đúc cầu là \n[Hình ảnh đồ thị hàm số đường thẳng y=5 cắt nhánh đồ thị y=4-x^2/100, tạo ra một hình phẳng]",
+      "CorrectAnswer": "840",
+      "Explain": "Dựa vào hình vẽ, vòm cầu dưới là parabol $y = 4 - \\dfrac{x^2}{100}$, tiếp xúc với chân cầu tại $y=0$. Giao điểm của parabol với trục hoành: $4 - \\dfrac{x^2}{100} = 0 \\Leftrightarrow x = \\pm 20$. \nĐộ dài cầu tương ứng từ $x=-20$ đến $x=20$. \nDiện tích mặt cắt: $S = \\displaystyle \\int_{-20}^{20} \\Big(5 - (4 - \\dfrac{x^2}{100})\\Big)dx = \\int_{-20}^{20} (1 + \\dfrac{x^2}{100})dx$. \nTính tích phân: $S = \\Big(x + \\dfrac{x^3}{300}\\Big)\\Big|_{-20}^{20} = (20 + \\dfrac{8000}{300}) - (-20 - \\dfrac{8000}{300}) = 2(20 + \\dfrac{80}{3}) = \\dfrac{280}{3}$ (m²). \nThể tích khối bê tông $V = S \\times \\text{Chiều rộng} = \\dfrac{280}{3} \\cdot 9 = 840$ (m³)."
+    },
+    {
+      "Id": "Q032",
+      "Type": "SA",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Phương trình mặt phẳng",
+      "Question": "Trong không gian với hệ tọa độ Oxyz, biết mặt phẳng $(P):ax+by+cz+d=0$ với $c<0$ đi qua hai điểm $A(0;1;0)$, $B(1;0;0)$ và tạo với mặt phẳng $(yOz)$ một góc $60^{\\circ}$. Tính giá trị $a+b+c$.",
+      "CorrectAnswer": "2-\\sqrt{2}",
+      "Explain": "Do $(P)$ qua $A(0;1;0)$ nên $b+d=0 \\Rightarrow d=-b$. Do $(P)$ qua $B(1;0;0)$ nên $a+d=0 \\Rightarrow d=-a$. Từ đó suy ra $a=b$. \nChọn $a=b=1 \\Rightarrow d=-1$. Mặt phẳng $(P)$ có vectơ pháp tuyến $\\overrightarrow{n_P}=(1; 1; c)$ và phương trình $x+y+cz-1=0$. \nMặt phẳng $(yOz)$ có phương trình $x=0$, vectơ pháp tuyến $\\overrightarrow{i}=(1; 0; 0)$. \nGóc giữa $(P)$ và $(yOz)$ là $60^\\circ$ nên ta có: $\\cos 60^\\circ = \\dfrac{|\\overrightarrow{n_P} \\cdot \\overrightarrow{i}|}{|\\overrightarrow{n_P}| \\cdot |\\overrightarrow{i}|} \\Leftrightarrow \\dfrac{1}{2} = \\dfrac{|1|}{\\sqrt{1^2+1^2+c^2} \\cdot 1} \\Leftrightarrow \\sqrt{c^2+2} = 2 \\Leftrightarrow c^2+2=4 \\Leftrightarrow c^2=2$. \nDo $c<0$ nên $c=-\\sqrt{2}$. Vậy $(P): x+y-\\sqrt{2}z-1=0$. Ta có $a=1, b=1, c=-\\sqrt{2} \\Rightarrow a+b+c = 2-\\sqrt{2}$."
+    },
+    {
+      "Id": "Q033",
+      "Type": "SA",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Phương pháp tọa độ trong không gian",
+      "Topic": "Góc trong không gian",
+      "Question": "Trong không gian Oxyz, cho đường thẳng $\\Delta_1: \\begin{cases} x=1+2t \\\\ y=2+t \\\\ z=-2-t \\end{cases}$ và mặt phẳng $(P):-x+2y+2z+5=0$. Gọi d là đường thẳng đi qua điểm $A(-1;0;-1)$ cắt đường thẳng $\\Delta_1$ và tạo với mặt phẳng $(P)$ một góc nhỏ nhất. Vectơ chỉ phương $\\overrightarrow{u_{d}}=(a;b;c)$. Tính tổng $a+2b-3c$?",
+      "CorrectAnswer": "9",
+      "Explain": "Giả sử đường thẳng $d$ cắt $\\Delta_1$ tại điểm $M(1+2t; 2+t; -2-t)$. Khi đó $d$ nhận $\\overrightarrow{AM} = (2t+2; t+2; -t-1)$ làm vectơ chỉ phương. \nVectơ pháp tuyến của $(P)$ là $\\overrightarrow{n} = (-1; 2; 2)$. \nGọi $\\alpha$ là góc giữa đường thẳng $d$ và $(P)$. Ta có $\\sin \\alpha = \\dfrac{|\\overrightarrow{AM} \\cdot \\overrightarrow{n}|}{|\\overrightarrow{AM}| \\cdot |\\overrightarrow{n}|} = \\dfrac{|-(2t+2) + 2(t+2) + 2(-t-1)|}{\\sqrt{(2t+2)^2 + (t+2)^2 + (-t-1)^2} \\cdot 3} = \\dfrac{|-2t|}{3|\\overrightarrow{AM}|}$. \nĐể $\\alpha$ nhỏ nhất thì $\\sin \\alpha$ phải nhỏ nhất. Dễ thấy $\\sin \\alpha \\ge 0$. Dấu \"=\" xảy ra khi $-2t = 0 \\Leftrightarrow t=0$. \nKhi đó góc $\\alpha = 0^\\circ$ (đường thẳng $d$ song song hoặc nằm trong $(P)$). \nVới $t=0$, ta có $\\overrightarrow{u_d} = \\overrightarrow{AM} = (2; 2; -1)$. Đồng nhất với $(a;b;c)$ ta được $a=2; b=2; c=-1$. \nVậy tổng $a + 2b - 3c = 2 + 2(2) - 3(-1) = 2 + 4 + 3 = 9$."
+    },
+    {
+      "Id": "Q034",
+      "Type": "SA",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "Nguyên hàm - Tích phân",
+      "Topic": "Ứng dụng hình học của tích phân",
+      "Question": "Một viên gạch hoa hình vuông cạnh 60 cm. Người thiết kế đã sử dụng bốn đường parabol có chung đỉnh tại tâm viên gạch để tạo ra bốn cánh hoa (được tô mầu sẫm như hình vẽ bên). Tính diện tích phần cánh hoa của viên gạch. \n[Hình ảnh một hình vuông với họa tiết 4 cánh hoa đối xứng tạo bởi các đường parabol đi qua các góc hình vuông]",
+      "CorrectAnswer": "1200",
+      "Explain": "Chọn hệ trục tọa độ với gốc O trùng với tâm viên gạch, các trục $Ox, Oy$ song song với các cạnh hình vuông. Khi đó hình vuông giới hạn bởi $x \\in [-30; 30]$ và $y \\in [-30; 30]$. \nBốn cánh hoa hướng về 4 góc của hình vuông. Xét phần cánh hoa thuộc góc phần tư thứ nhất (tạo bởi 2 đường parabol). \nĐường parabol thứ nhất có đỉnh tại O(0;0) và đi qua điểm góc $A(30; 30)$ có dạng $y = ax^2 \\Rightarrow 30 = a(30^2) \\Rightarrow a = \\dfrac{1}{30} \\Rightarrow y = \\dfrac{x^2}{30}$. \nĐường parabol thứ hai đối xứng qua $y=x$, có dạng $x = \\dfrac{y^2}{30} \\Rightarrow y = \\sqrt{30x}$ (với $x \\ge 0$). \nDiện tích một cánh hoa bằng diện tích giới hạn bởi 2 parabol trên khoảng $[0; 30]$: \n$S_1 = \\displaystyle \\int_{0}^{30} \\Big(\\sqrt{30x} - \\dfrac{x^2}{30}\\Big) dx = \\Big( \\dfrac{2}{3} \\sqrt{30} \\cdot x^{3/2} - \\dfrac{x^3}{90} \\Big) \\Big|_{0}^{30} = \\dfrac{2}{3} \\sqrt{30} \\cdot 30\\sqrt{30} - \\dfrac{27000}{90} = 600 - 300 = 300 \\text{ (cm}^2\\text{)}$. \nViên gạch có 4 cánh hoa đối xứng, nên tổng diện tích là: $S = 4 \\times 300 = 1200 \\text{ (cm}^2\\text{)}$."
+    },
+    {
+      "Id": "HT122004",
+      "Type": "MC",
+      "Level": "Nhận biết",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hàm số $f(x)$ liên tục trên đoạn $[a; b]$ và $F(x)$ là một nguyên hàm của $f(x)$ trên đoạn $[a; b]$. Công thức Newton-Leibniz để tính tích phân từ $a$ đến $b$ của $f(x)$ là:",
+      "Options": {
+        "A": "$\\int_a^b f(x) dx = F(b) - F(a)$",
+        "B": "$\\int_a^b f(x) dx = F(a) - F(b)$",
+        "C": "$\\int_a^b f(x) dx = F'(b) - F'(a)$",
+        "D": "$\\int_a^b f(x) dx = F(b) + F(a)$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Theo định nghĩa tích phân xác định (Công thức Newton-Leibniz), tích phân của hàm số $f(x)$ từ $a$ đến $b$ bằng hiệu số của nguyên hàm tại biên trên và biên dưới: $\\int_a^b f(x) dx = F(b) - F(a)$."
+    },
+    {
+      "Id": "HT122005",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Biết $\\int_1^3 f(x) dx = 4$ và $\\int_1^3 g(x) dx = -2$. Giá trị của $I = \\int_1^3 [2f(x) - 3g(x)] dx$ bằng:",
+      "Options": {
+        "A": "14",
+        "B": "2",
+        "C": "10",
+        "D": "6"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Sử dụng tính chất tuyến tính của tích phân: $I = 2\\int_1^3 f(x) dx - 3\\int_1^3 g(x) dx = 2(4) - 3(-2) = 8 + 6 = 14$."
+    },
+    {
+      "Id": "HT122006",
+      "Type": "MC",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_0^1 (3x^2 + 2x) dx$.",
+      "Options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "CorrectAnswer": "B",
+      "Explain": "$I = \\int_0^1 (3x^2 + 2x) dx = (x^3 + x^2) |_0^1 = (1^3 + 1^2) - (0^3 + 0^2) = 2$."
+    },
+    {
+      "Id": "HT122007",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Bằng cách đặt biến số $u = \\ln x$, tích phân $I = \\int_1^e \\frac{\\ln x}{x} dx$ trở thành:",
+      "Options": {
+        "A": "$I = \\int_0^1 u du$",
+        "B": "$I = \\int_1^e u du$",
+        "C": "$I = \\int_1^e \\frac{1}{u} du$",
+        "D": "$I = \\int_0^1 \\frac{1}{u} du$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Đặt $u = \\ln x \\Rightarrow du = \\frac{1}{x} dx$. Đổi cận: $x=1 \\Rightarrow u=0$; $x=e \\Rightarrow u=1$. Khi đó $I = \\int_0^1 u du$."
+    },
+    {
+      "Id": "HT122008",
+      "Type": "MC",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Tính tích phân $I = \\int_0^{\\pi/2} x \\cos x dx$ bằng phương pháp tích phân từng phần.",
+      "Options": {
+        "A": "$\\frac{\\pi}{2} - 1$",
+        "B": "$\\frac{\\pi}{2}$",
+        "C": "$1$",
+        "D": "$\\frac{\\pi}{2} + 1$"
+      },
+      "CorrectAnswer": "A",
+      "Explain": "Đặt $u = x, dv = \\cos x dx \\Rightarrow du = dx, v = \\sin x$. Áp dụng công thức: $I = x \\sin x |_0^{\\pi/2} - \\int_0^{\\pi/2} \\sin x dx = (\\frac{\\pi}{2} \\sin\\frac{\\pi}{2} - 0) + \\cos x |_0^{\\pi/2} = \\frac{\\pi}{2} + (0 - 1) = \\frac{\\pi}{2} - 1$."
+    },
+    {
+      "Id": "HT122009",
+      "Type": "TF",
+      "Level": "Thông hiểu",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho $f(x), g(x)$ là các hàm số liên tục trên đoạn $[a; b]$. Xét tính đúng sai của các khẳng định sau:",
+      "Options": {
+        "a": "$\\int_a^b [f(x) + g(x)] dx = \\int_a^b f(x) dx + \\int_a^b g(x) dx$.",
+        "b": "$\\int_a^b k f(x) dx = k \\int_a^b f(x) dx$ với mọi hằng số $k$.",
+        "c": "$\\int_a^b f(x) dx = -\\int_b^a f(x) dx$.",
+        "d": "Nếu $f(x) \\ge 0$ trên $[a; b]$ thì $\\int_a^b f(x) dx \\ge 0$."
+      },
+      "CorrectAnswer": "DDDD",
+      "Explain": "Các ý a, b, c, d đều là các tính chất cơ bản của tích phân xác định được nêu trong sách giáo khoa Chân trời sáng tạo."
+    },
+    {
+      "Id": "HT122010",
+      "Type": "TF",
+      "Level": "Vận dụng",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Xét tích phân $I = \\int_0^1 (1-x)^5 dx$. Một học sinh thực hiện các bước giải như sau:",
+      "Options": {
+        "a": "Đặt $u = 1-x$, suy ra $du = dx$.",
+        "b": "Đổi cận: Khi $x=0$ thì $u=1$; khi $x=1$ thì $u=0$.",
+        "c": "Biểu thức tích phân trở thành $I = \\int_1^0 u^5 (-du) = \\int_0^1 u^5 du$.",
+        "d": "Giá trị của tích phân là $I = \\frac{1}{6}$."
+      },
+      "CorrectAnswer": "SDDD",
+      "Explain": "a) Sai vì $du = -dx$. b) Đúng. c) Đúng vì $I = \\int_1^0 u^5 (-du) = -\\int_1^0 u^5 du = \\int_0^1 u^5 du$. d) Đúng vì $\\frac{u^6}{6}|_0^1 = \\frac{1}{6}$."
+    },
+    {
+      "Id": "HT122011",
+      "Type": "TF",
+      "Level": "Vận dụng cao",
+      "Grade": "12",
+      "Subject": "Toán",
+      "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN",
+      "Topic": "Tích phân",
+      "Question": "Cho hình phẳng $(H)$ giới hạn bởi đồ thị hàm số $y = \\sqrt{x}$, trục hoành và đường thẳng $x = 4$. Gọi $S$ là diện tích của $(H)$ và $V$ là thể tích khối tròn xoay tạo thành khi quay $(H)$ quanh trục $Ox$.",
+      "Options": {
+        "a": "Diện tích $S$ được tính bởi công thức $S = \\int_0^4 \\sqrt{x} dx$.",
+        "b": "Giá trị của $S$ bằng $\\frac{16}{3}$.",
+        "c": "Thể tích $V$ được tính bởi công thức $V = \\pi \\int_0^4 \\sqrt{x} dx$.",
+        "d": "Giá trị của $V$ bằng $8\\pi$."
+      },
+      "CorrectAnswer": "DDSD",
+      "Explain": "a) Đúng vì $\\sqrt{x} \\ge 0$ trên $[0;4]$. b) Đúng vì $S = \\left.\\frac{2}{3}x^{3/2}\\right|_0^4 = \\frac{16}{3}$. c) Sai vì công thức thể tích khối tròn xoay là $V = \\pi \\int_0^4 (\\sqrt{x})^2 dx = \\pi \\int_0^4 x dx$, không phải $\\pi \\int_0^4 \\sqrt{x} dx$. d) Đúng vì $V = \\pi \\left.\\frac{x^2}{2}\\right|_0^4 = 8\\pi$."
+    }
+  ],
+  "sets": [
+    {
+      "id": "set_toan12_all",
+      "name": "Toàn tập Toán 12 (153 câu)",
+      "desc": "Ngân hàng câu hỏi Toán 12 đầy đủ gồm Nguyên hàm, Tích phân, Không gian Oxyz và Xác suất",
+      "color": "#6c4cf5",
+      "filter": {
+        "Grade": "12",
+        "Subject": "Toán"
+      },
+      "questionIds": [],
+      "createdAt": 1793848547203
+    },
+    {
+      "id": "set_nguyenham_tichphan",
+      "name": "Nguyên hàm & Tích phân",
+      "desc": "Trọn bộ chuyên đề Nguyên hàm, Tích phân và Ứng dụng hình học",
+      "color": "#3b82f6",
+      "filter": {
+        "Chapter": "NGUYÊN HÀM VÀ TÍCH PHÂN"
+      },
+      "questionIds": [],
+      "createdAt": 1793848547203
+    },
+    {
+      "id": "set_toado_oxyz",
+      "name": "Tọa độ không gian Oxyz",
+      "desc": "Mặt phẳng, đường thẳng, mặt cầu, khoảng cách và góc",
+      "color": "#22c55e",
+      "filter": {
+        "Chapter": "Phương pháp tọa độ trong không gian"
+      },
+      "questionIds": [],
+      "createdAt": 1793848547203
+    },
+    {
+      "id": "set_xac_suat",
+      "name": "Xác suất có điều kiện & Bayes",
+      "desc": "Công thức xác suất toàn phần và công thức Bayes",
+      "color": "#f59e0b",
+      "filter": {
+        "Subject": "Toán",
+        "Chapter": "Xác suất có điều kiện"
+      },
+      "questionIds": [],
+      "createdAt": 1793848547203
+    }
+  ],
+  "gameConfigs": {
+    "keo-co": {
+      "enabled": true,
+      "setId": "set_nguyenham_tichphan"
+    },
+    "race": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "xuc-xac": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "dau-truong": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "trieu-phu": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "lat-manh": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "vong-quay": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "shooter": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "o-chu": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    },
+    "olympia": {
+      "enabled": true,
+      "setId": "set_toan12_all"
+    }
+  },
+  "settings": {
+    "siteName": "Sân Chơi Tri Thức",
+    "slogan": "Học mà chơi — Chơi mà học!",
+    "announcement": "Chào mừng Thầy Cô và các em học sinh đến với Sân Chơi Tri Thức!",
+    "defaultFreeze": 3,
+    "defaultGoal": 10,
+    "showExplain": true,
+    "saveResults": true,
+    "allowHostAnyone": true
+  },
+  "presets": []
+}

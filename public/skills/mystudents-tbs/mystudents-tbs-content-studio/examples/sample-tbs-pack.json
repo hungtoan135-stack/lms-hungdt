@@ -1,0 +1,106 @@
+{
+  "packType": "toangoc-content-pack",
+  "packName": "Goi_VaGoc_Thang12_2026_Lop9_TBS",
+  "version": "2.0",
+  "targetMonth": "12/2026",
+  "supportLessons": [
+    {
+      "id": "ls-tbs-12-s01",
+      "skillId": "S01",
+      "type": "Cảnh báo lỗi sai",
+      "title": "3 giây soi dấu trước khi phá ngoặc -(a - b)",
+      "body": "• Trước ngoặc dấu CỘNG (+): giữ nguyên dấu mọi số hạng bên trong.\n• Trước ngoặc dấu TRỪ (-): ĐỔI DẤU TẤT CẢ các số hạng bên trong (+ thành -, - thành +).\n• Ví dụ mẫu: 9 - (9 - 3x) = 9 - 9 + 3x = 3x.",
+      "quickCheck": "Phá ngoặc và rút gọn: 10 - (10 - 4x) = ?",
+      "quickCheckAnswer": "4x"
+    },
+    {
+      "id": "ls-tbs-12-s06",
+      "skillId": "S06",
+      "type": "Mẹo nhớ nhanh",
+      "title": "Công thức 3 bước chống quên 2ab khi bình phương (x ± a)²",
+      "body": "• Bước 1: Bình phương số đầu (x²).\n• Bước 2: Giữ dấu ở giữa rồi tính GẤP ĐÔI TÍCH (± 2·x·a).\n• Bước 3: Luôn CỘNG bình phương số sau (+ a²).\n• Ví dụ mẫu: (x - 5)² = x² - 10x + 25.",
+      "quickCheck": "Hệ số của x (kèm dấu) trong khai triển (x - 6)² là bao nhiêu?",
+      "quickCheckAnswer": "-12"
+    }
+  ],
+  "practiceDrills": [
+    {
+      "id": "dr-tbs-12-s04",
+      "title": "Thực hành 3 tầng: Phá ngoặc & Chuyển vế giải PT (S01 → S04)",
+      "skillId": "S04",
+      "grade": "9",
+      "passScore": 7.0,
+      "items": [
+        {
+          "tier": "Tầng A - Bắt lỗi sai",
+          "prompt": "Bạn Nam tính 5 - (5 + 7) = 5 - 5 + 7 = 7. Kết quả đúng phải là bao nhiêu?",
+          "hint": "Trước ngoặc là dấu trừ (-), nên +7 bên trong phải đổi thành -7.",
+          "answer": "-7"
+        },
+        {
+          "tier": "Tầng B - Điền khuyết từng bước",
+          "promptHtml": "Giải từng bước phương trình: <span class=\"math-expr\">-4x + 15 = 3</span>",
+          "hint": "Chuyển +15 sang vế phải thành -15, thu gọn rồi chia hai vế cho -4.",
+          "blanks": [
+            {
+              "before": "-4x = 3 - 15 = ",
+              "answer": "-12",
+              "after": "",
+              "errorHint": "Có 3 nhưng nợ 15 là còn nợ 12 (-12)."
+            },
+            {
+              "before": "⇒ x = (-12) : (-4) = ",
+              "answer": "3",
+              "after": "",
+              "errorHint": "Số âm chia số âm cho kết quả DƯƠNG: (-12) : (-4) = 3."
+            }
+          ],
+          "answer": "3"
+        },
+        {
+          "tier": "Tầng C - Tự luyện chuẩn hóa",
+          "promptHtml": "Tìm x biết: <span class=\"math-expr\">3(x - 2) = 9</span>",
+          "hint": "Chia hai vế cho 3 được x - 2 = 3, sau đó chuyển -2 thành +2.",
+          "answer": "5"
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "as-tbs-12-2026",
+      "title": "Đề Khảo sát Cuối Tháng 12/2026 — Vá gốc Dấu ngoặc, PT & HĐT (TBS)",
+      "period": "Cuối Tháng 12/2026",
+      "grade": "9",
+      "skillId": "S04",
+      "duration": "15 phút",
+      "durationMinutes": 15,
+      "questions": [
+        {
+          "q": "Kết quả của phép tính -8 - 5 là:",
+          "type": "mcq",
+          "options": ["-13", "-3", "3", "13"],
+          "answer": "-13"
+        },
+        {
+          "q": "Phá ngoặc biểu thức -(x - 7) ta được:",
+          "type": "mcq",
+          "options": ["-x - 7", "-x + 7", "x - 7", "x + 7"],
+          "answer": "-x + 7"
+        },
+        {
+          "q": "Nghiệm của phương trình -2x + 10 = 0 là:",
+          "type": "short",
+          "options": [],
+          "answer": "5"
+        },
+        {
+          "q": "Khai triển đúng của (x - 4)² là:",
+          "type": "mcq",
+          "options": ["x² - 16", "x² + 16", "x² - 4x + 16", "x² - 8x + 16"],
+          "answer": "x² - 8x + 16"
+        }
+      ]
+    }
+  ]
+}

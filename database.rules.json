@@ -1,0 +1,46 @@
+{
+  "rules": {
+    "rooms": {
+      ".read": "auth != null && (auth.token.role == 'teacher' || auth.token.admin == true || (auth.token.email_verified == true && (auth.token.email == 'hungtoan135@gmail.com' || auth.token.email == 'tailieutoantbs@gmail.com')))",
+      "$pin": {
+        ".read": true,
+        ".write": "auth != null && (!data.exists() || data.child('meta/hostUid').val() == auth.uid || auth.token.role == 'teacher' || auth.token.admin == true || (auth.token.email_verified == true && (auth.token.email == 'hungtoan135@gmail.com' || auth.token.email == 'tailieutoantbs@gmail.com')))",
+        "players": {
+          "$pid": {
+            ".write": "root.child('rooms/' + $pin + '/meta').exists() && (!data.exists() || data.child('uid').val() == auth.uid || !data.child('uid').exists())",
+            ".validate": "!newData.exists() || (newData.hasChildren(['name']) && newData.child('name').isString() && newData.child('name').val().length <= 120)"
+          }
+        },
+        "answers": {
+          "$qi": {
+            "$pid": {
+              ".write": "root.child('rooms/' + $pin + '/meta').exists() && !data.exists()",
+              ".validate": "newData.exists()"
+            }
+          }
+        }
+      }
+    },
+    "extest_rooms": {
+      ".read": "auth != null && (auth.token.role == 'teacher' || auth.token.admin == true || (auth.token.email_verified == true && (auth.token.email == 'hungtoan135@gmail.com' || auth.token.email == 'tailieutoantbs@gmail.com')))",
+      "$room": {
+        ".read": true,
+        ".write": "auth != null && (!data.exists() || data.child('hostUid').val() == auth.uid || auth.token.role == 'teacher' || auth.token.admin == true || (auth.token.email_verified == true && (auth.token.email == 'hungtoan135@gmail.com' || auth.token.email == 'tailieutoantbs@gmail.com')))",
+        "submissions": {
+          "$subId": {
+            ".write": "root.child('extest_rooms/' + $room + '/meta').exists() && !data.exists()",
+            ".validate": "newData.hasChildren(['studentId', 'score'])"
+          }
+        }
+      }
+    },
+    "latex_bank_data": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.role == 'teacher' || auth.token.admin == true || (auth.token.email_verified == true && (auth.token.email == 'hungtoan135@gmail.com' || auth.token.email == 'tailieutoantbs@gmail.com')))"
+    },
+    "status": {
+      ".read": true,
+      ".write": "auth != null && (auth.token.role == 'teacher' || auth.token.admin == true || (auth.token.email_verified == true && (auth.token.email == 'hungtoan135@gmail.com' || auth.token.email == 'tailieutoantbs@gmail.com')))"
+    }
+  }
+}

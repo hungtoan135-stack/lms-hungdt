@@ -1,0 +1,896 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where([data-display-mode="dark"], [data-display-mode="dark"] *));
+
+@theme {
+  --color-tbs-50: var(--tbs-50);
+  --color-tbs-100: var(--tbs-100);
+  --color-tbs-200: var(--tbs-200);
+  --color-tbs-500: var(--tbs-500);
+  --color-tbs-600: var(--tbs-600);
+  --color-tbs-700: var(--tbs-700);
+  --color-tbs-800: var(--tbs-800);
+  --color-tbs-900: var(--tbs-900);
+  --color-tbs-950: var(--tbs-950);
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-600: #d97706;
+}
+
+/* =========================================================================
+   EDUMATH TBS UNIFIED DESIGN SYSTEM v5.0
+   Unifies index.html Brand Themes + Academic Precision × Tactile Joy
+   ========================================================================= */
+
+:root {
+  /* Default Portal Brand Theme: Xanh dương nhạt (sky-light) */
+  --page-bg: #eef7ff;
+  --grid-color: rgba(14, 165, 233, 0.085);
+  --tbs-50: #f0f9ff;
+  --tbs-100: #e0f2fe;
+  --tbs-200: #bae6fd;
+  --tbs-500: #0ea5e9;
+  --tbs-600: #0284c7;
+  --tbs-700: #0369a1;
+  --tbs-800: #075985;
+  --tbs-900: #0c4a6e;
+  --tbs-950: #082f49;
+  --hero-s1: rgba(8, 56, 94, 0.86);
+  --hero-s2: rgba(3, 105, 161, 0.70);
+  --hero-s3: rgba(14, 165, 233, 0.28);
+  --hero-s4: rgba(12, 74, 110, 0.10);
+  --header-border: rgba(186, 230, 253, 0.9);
+
+  --tbs-primary: var(--tbs-600);
+  --tbs-primary-dark: var(--tbs-800);
+  --tbs-primary-2: #06b6d4;
+  --tbs-primary-light: var(--tbs-100);
+  --tbs-primary-glow: rgba(2, 132, 199, 0.36);
+  --tbs-accent: #06b6d4;
+  --tbs-gold: #f59e0b;
+  --tbs-emerald: #10b981;
+  --tbs-rose: #f43f5e;
+  --app-font-scale: 1;
+
+  --surface-bg: #f3f6fc;
+  --surface-card: rgba(255, 255, 255, 0.93);
+  --surface-card-strong: rgba(255, 255, 255, 0.98);
+  --surface-border: rgba(199, 210, 254, 0.72);
+  --surface-shadow: 0 14px 36px -18px rgba(30, 41, 59, 0.14), 0 2px 8px -2px rgba(79, 70, 229, 0.06);
+  --text-main: #0f172a;
+  --text-muted: #475569;
+
+  --hero-1: #0f172a;
+  --hero-2: #312e81;
+  --hero-3: #0369a1;
+
+  --bg-mesh:
+    radial-gradient(circle at 10% 10%, rgba(79, 70, 229, 0.11) 0px, transparent 42%),
+    radial-gradient(circle at 90% 14%, rgba(6, 182, 212, 0.11) 0px, transparent 42%),
+    radial-gradient(circle at 52% 90%, rgba(245, 158, 11, 0.07) 0px, transparent 48%),
+    linear-gradient(155deg, #f8fafc 0%, #eef2ff 52%, #f0f9ff 100%);
+
+  --spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-display-mode="dark"] {
+  --surface-bg: #070c18;
+  --surface-card: rgba(15, 23, 42, 0.88);
+  --surface-card-strong: rgba(17, 25, 45, 0.96);
+  --surface-border: rgba(99, 102, 241, 0.24);
+  --surface-shadow: 0 18px 42px -16px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --hero-1: #070b18;
+  --hero-2: #1e1b4b;
+  --hero-3: #0c4a6e;
+
+  --bg-mesh:
+    radial-gradient(circle at 12% 10%, rgba(99, 102, 241, 0.19) 0px, transparent 45%),
+    radial-gradient(circle at 88% 16%, rgba(34, 211, 238, 0.14) 0px, transparent 42%),
+    radial-gradient(circle at 50% 95%, rgba(244, 63, 94, 0.08) 0px, transparent 45%),
+    linear-gradient(155deg, #060a14 0%, #0b1224 55%, #0f172a 100%);
+}
+
+/* 6 Dynamic Color Palettes */
+[data-palette="ocean"] {
+  --tbs-primary: #0284c7;
+  --tbs-primary-dark: #0369a1;
+  --tbs-primary-2: #06b6d4;
+  --tbs-primary-light: #e0f2fe;
+  --tbs-primary-glow: rgba(2, 132, 199, 0.36);
+}
+[data-palette="emerald"] {
+  --tbs-primary: #059669;
+  --tbs-primary-dark: #047857;
+  --tbs-primary-2: #14b8a6;
+  --tbs-primary-light: #d1fae5;
+  --tbs-primary-glow: rgba(5, 150, 105, 0.36);
+}
+[data-palette="gold"] {
+  --tbs-primary: #d97706;
+  --tbs-primary-dark: #b45309;
+  --tbs-primary-2: #f59e0b;
+  --tbs-primary-light: #fef3c7;
+  --tbs-primary-glow: rgba(217, 119, 6, 0.38);
+}
+[data-palette="rose"] {
+  --tbs-primary: #e11d48;
+  --tbs-primary-dark: #be123c;
+  --tbs-primary-2: #fb7185;
+  --tbs-primary-light: #ffe4e6;
+  --tbs-primary-glow: rgba(225, 29, 72, 0.36);
+}
+[data-palette="violet"] {
+  --tbs-primary: #7c3aed;
+  --tbs-primary-dark: #6d28d9;
+  --tbs-primary-2: #a855f7;
+  --tbs-primary-light: #ede9fe;
+  --tbs-primary-glow: rgba(124, 58, 237, 0.36);
+}
+
+html {
+  font-size: calc(16px * var(--app-font-scale, 1));
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+[data-font="vietnam"] body { font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif; }
+[data-font="times"] body { font-family: 'Times New Roman', Georgia, serif; }
+[data-font="montserrat"] body { font-family: 'Montserrat', 'Be Vietnam Pro', sans-serif; }
+[data-font="baloo"] body { font-family: 'Baloo 2', 'Be Vietnam Pro', cursive; }
+
+/* Native Vietnamese-safe display font stack (replaces Outfit which lacks Vietnamese glyphs) */
+h1, h2, h3, .tbs-display {
+  font-family: 'Be Vietnam Pro', 'Montserrat', system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+[data-font="montserrat"] h1,
+[data-font="montserrat"] h2,
+[data-font="montserrat"] .tbs-display {
+  font-family: 'Montserrat', 'Be Vietnam Pro', sans-serif;
+}
+[data-font="times"] h1,
+[data-font="times"] h2,
+[data-font="times"] .tbs-display {
+  font-family: 'Times New Roman', Georgia, serif;
+}
+[data-font="baloo"] h1,
+[data-font="baloo"] h2,
+[data-font="baloo"] .tbs-display {
+  font-family: 'Baloo 2', 'Be Vietnam Pro', cursive;
+}
+.tbs-script {
+  font-family: 'Dancing Script', cursive;
+}
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body {
+  background: var(--bg-mesh);
+  background-attachment: fixed;
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.55;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(99, 102, 241, 0.65); }
+
+/* =========================================================================
+   GLASSMORPHISM 2.5 & ELEVATED SURFACES
+   ========================================================================= */
+.tbs-glass {
+  background: var(--surface-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--surface-border);
+  box-shadow: var(--surface-shadow);
+}
+
+.tbs-glass-hover {
+  transition: transform 0.28s var(--spring), box-shadow 0.28s var(--spring), border-color 0.2s ease;
+}
+.tbs-glass-hover:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--tbs-primary) 45%, var(--surface-border));
+  box-shadow: 0 24px 44px -18px var(--tbs-primary-glow), 0 4px 12px -4px rgba(15, 23, 42, 0.08);
+}
+
+/* =========================================================================
+   COSMIC MATH HERO ARENA
+   ========================================================================= */
+.tbs-hero-arena {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 16% 20%, rgba(56, 189, 248, 0.32), transparent 46%),
+    radial-gradient(circle at 86% 22%, rgba(236, 72, 153, 0.26), transparent 44%),
+    radial-gradient(circle at 58% 96%, rgba(250, 204, 21, 0.2), transparent 42%),
+    linear-gradient(132deg, var(--hero-1) 0%, var(--hero-2) 52%, var(--hero-3) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 28px 64px -24px rgba(15, 23, 42, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.tbs-hero-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 30px 30px;
+  mask-image: radial-gradient(circle at 42% 45%, #000 35%, transparent 88%);
+}
+
+.tbs-shimmer-text {
+  background: linear-gradient(90deg, #fef08a 0%, #38bdf8 34%, #f472b6 68%, #fef08a 100%);
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: tbsShimmer 7s linear infinite;
+}
+
+@keyframes tbsShimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 240% 50%; }
+}
+
+@keyframes tbsFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-9px) rotate(3deg); }
+}
+
+.tbs-float {
+  animation: tbsFloat 5.5s ease-in-out infinite;
+}
+
+/* Radiant Centerpiece Halo Rays for School Logo */
+@keyframes tbsHaloSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes tbsHaloPulse {
+  0%, 100% { transform: scale(0.95); opacity: 0.72; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+.tbs-halo-rays {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(254, 240, 138, 0.52) 0deg 6deg,
+    rgba(56, 189, 248, 0.14) 6deg 11deg,
+    transparent 11deg 20deg
+  );
+  -webkit-mask-image: radial-gradient(circle, #000 18%, rgba(0, 0, 0, 0.7) 44%, transparent 72%);
+  mask-image: radial-gradient(circle, #000 18%, rgba(0, 0, 0, 0.7) 44%, transparent 72%);
+  animation: tbsHaloSpin 28s linear infinite;
+}
+
+.tbs-halo-rays-reverse {
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: repeating-conic-gradient(
+    from 10deg,
+    rgba(255, 255, 255, 0.34) 0deg 4deg,
+    transparent 4deg 24deg
+  );
+  -webkit-mask-image: radial-gradient(circle, #000 22%, rgba(0, 0, 0, 0.5) 48%, transparent 70%);
+  mask-image: radial-gradient(circle, #000 22%, rgba(0, 0, 0, 0.5) 48%, transparent 70%);
+  animation: tbsHaloSpin 40s linear infinite reverse;
+}
+
+.tbs-halo-glow {
+  position: absolute;
+  width: 196px;
+  height: 196px;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(
+    circle,
+    rgba(254, 240, 138, 0.65) 0%,
+    rgba(250, 204, 21, 0.28) 38%,
+    rgba(56, 189, 248, 0.16) 62%,
+    transparent 76%
+  );
+  filter: blur(8px);
+  animation: tbsHaloPulse 4s ease-in-out infinite;
+}
+
+.tbs-halo-ring {
+  position: absolute;
+  width: 146px;
+  height: 146px;
+  border-radius: 9999px;
+  pointer-events: none;
+  border: 1.5px dashed rgba(254, 240, 138, 0.55);
+  animation: tbsHaloSpin 22s linear infinite;
+}
+
+@keyframes tbsFadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tbs-fade-up {
+  animation: tbsFadeUp 0.35s var(--spring) both;
+}
+
+/* =========================================================================
+   3D METALLIC & VIETNAMESE CALLIGRAPHY HERO TYPOGRAPHY (index.html)
+   ========================================================================= */
+.dth-3d-stack {
+  position: relative;
+  display: inline-block;
+}
+
+.dth-3d-main-back {
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  pointer-events: none;
+  user-select: none;
+  -webkit-text-stroke: 1.5px rgba(12, 74, 110, 0.9);
+  text-shadow:
+    0 1px 0 #7dd3fc,
+    0 2px 0 #0284c7,
+    0 3px 0 #0369a1,
+    0 4px 0 #075985,
+    0 5px 0 #0c4a6e,
+    0 6px 0 #082f49,
+    0 10px 18px rgba(2, 6, 23, 0.78),
+    0 0 26px rgba(56, 189, 248, 0.55);
+}
+
+.dth-3d-main-front {
+  position: relative;
+  background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 42%, #bae6fd 78%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.65));
+}
+
+.dth-calligraphy-font {
+  font-family: 'Charm', 'Dancing Script', Georgia, cursive;
+  letter-spacing: 0.04em;
+}
+
+.dth-3d-gold-back {
+  position: absolute;
+  inset: 0;
+  color: transparent;
+  pointer-events: none;
+  user-select: none;
+  -webkit-text-stroke: 1.5px rgba(120, 53, 15, 0.85);
+  text-shadow:
+    0 1px 0 #f59e0b,
+    0 2px 0 #d97706,
+    0 3px 0 #b45309,
+    0 4px 0 #92400e,
+    0 5px 0 #78350f,
+    0 6px 0 #451a03,
+    0 11px 22px rgba(2, 6, 23, 0.82),
+    0 0 32px rgba(251, 191, 36, 0.62);
+}
+
+.dth-3d-gold-front {
+  position: relative;
+  background: linear-gradient(180deg, #fffef2 0%, #fef08a 38%, #fbbf24 72%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.6));
+}
+
+/* =========================================================================
+   TACTILE 3D BUTTONS (Primary, Emerald, Gold, Rose)
+   ========================================================================= */
+.tbs-btn-primary {
+  position: relative;
+  background: linear-gradient(135deg, var(--tbs-primary) 0%, var(--tbs-primary-dark) 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--tbs-primary-dark) 82%, #000), 0 10px 22px -8px var(--tbs-primary-glow);
+  transition: transform 0.16s var(--spring), box-shadow 0.16s ease, filter 0.16s ease;
+}
+.tbs-btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 6px 0 color-mix(in srgb, var(--tbs-primary-dark) 82%, #000), 0 14px 26px -8px var(--tbs-primary-glow);
+}
+.tbs-btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--tbs-primary-dark) 82%, #000), 0 4px 10px -4px var(--tbs-primary-glow);
+}
+
+.tbs-btn-emerald {
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 0 #065f46, 0 10px 22px -8px rgba(16, 185, 129, 0.45);
+  transition: transform 0.16s var(--spring), box-shadow 0.16s ease;
+}
+.tbs-btn-emerald:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #065f46, 0 14px 26px -8px rgba(16, 185, 129, 0.52);
+}
+.tbs-btn-emerald:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #065f46;
+}
+
+.tbs-btn-gold {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 0 #92400e, 0 10px 22px -8px rgba(245, 158, 11, 0.48);
+  transition: transform 0.16s var(--spring), box-shadow 0.16s ease;
+}
+.tbs-btn-gold:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #92400e, 0 14px 26px -8px rgba(245, 158, 11, 0.56);
+}
+.tbs-btn-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #92400e;
+}
+
+/* =========================================================================
+   ACADEMIC QUESTION & ANSWER TYPOGRAPHY + JEWEL-PASTEL OPTION CARDS (v4.3)
+   ========================================================================= */
+.tbs-question-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface-card-strong);
+  border: 1.5px solid var(--surface-border);
+  box-shadow: 0 20px 44px -22px rgba(30, 41, 59, 0.18), 0 4px 12px -4px rgba(79, 70, 229, 0.06);
+}
+[data-display-mode="dark"] .tbs-question-card {
+  background: linear-gradient(180deg, rgba(17, 25, 46, 0.96) 0%, rgba(13, 19, 36, 0.96) 100%);
+  border-color: rgba(129, 140, 248, 0.24);
+  box-shadow: 0 22px 48px -20px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.tbs-question-stem {
+  font-size: calc(clamp(1.125rem, 1.06rem + 0.32vw, 1.25rem) * var(--exam-q-scale, 1));
+  line-height: 1.78;
+  font-weight: 500;
+  color: #0f172a;
+  letter-spacing: -0.005em;
+  transition: font-size 0.16s ease;
+}
+[data-display-mode="dark"] .tbs-question-stem {
+  color: #f8fafc;
+}
+.tbs-question-stem .katex {
+  font-size: 1.12em;
+}
+
+.tbs-answer-text {
+  font-size: calc(1.0625rem * var(--exam-q-scale, 1));
+  line-height: 1.62;
+  font-weight: 600;
+  color: #0f172a;
+  transition: font-size 0.16s ease;
+}
+[data-display-mode="dark"] .tbs-answer-text {
+  color: #f1f5f9;
+}
+.tbs-answer-text .katex {
+  font-size: 1.1em;
+}
+
+.tbs-explain-text {
+  font-size: calc(0.985rem * var(--exam-q-scale, 1));
+  line-height: 1.74;
+  color: #1e293b;
+  transition: font-size 0.16s ease;
+}
+[data-display-mode="dark"] .tbs-explain-text {
+  color: #e2e8f0;
+}
+.tbs-explain-text .katex {
+  font-size: 1.08em;
+}
+
+.tbs-opt-card {
+  position: relative;
+  border-width: 1.5px;
+  border-style: solid;
+  transition: transform 0.2s var(--spring), box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.tbs-opt-card:hover:not(:disabled) {
+  transform: translateY(-2.5px);
+}
+.tbs-opt-card:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+/* A: Executive Sapphire Blue */
+.tbs-opt-0 {
+  background: linear-gradient(135deg, #f8fbff 0%, #ebf5ff 100%);
+  border-color: #93c5fd;
+  box-shadow: 0 3px 0 #60a5fa, 0 10px 20px -10px rgba(37, 99, 235, 0.22);
+}
+.tbs-opt-0:hover:not(:disabled) {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border-color: #3b82f6;
+}
+.tbs-opt-0 .tbs-opt-key {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  box-shadow: 0 3px 0 #1e40af, 0 6px 12px -4px rgba(37, 99, 235, 0.45);
+}
+[data-display-mode="dark"] .tbs-opt-0 {
+  background: linear-gradient(135deg, rgba(30, 58, 138, 0.36), rgba(29, 78, 216, 0.18));
+  border-color: rgba(96, 165, 250, 0.42);
+  box-shadow: 0 3px 0 rgba(37, 99, 235, 0.65);
+}
+
+/* B: Executive Emerald Teal */
+.tbs-opt-1 {
+  background: linear-gradient(135deg, #f5fdf9 0%, #e3f9ef 100%);
+  border-color: #6ee7b7;
+  box-shadow: 0 3px 0 #34d399, 0 10px 20px -10px rgba(5, 150, 105, 0.22);
+}
+.tbs-opt-1:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border-color: #10b981;
+}
+.tbs-opt-1 .tbs-opt-key {
+  background: linear-gradient(135deg, #059669, #047857);
+  color: #fff;
+  box-shadow: 0 3px 0 #065f46, 0 6px 12px -4px rgba(5, 150, 105, 0.45);
+}
+[data-display-mode="dark"] .tbs-opt-1 {
+  background: linear-gradient(135deg, rgba(6, 78, 59, 0.4), rgba(4, 120, 87, 0.18));
+  border-color: rgba(52, 211, 153, 0.42);
+  box-shadow: 0 3px 0 rgba(5, 150, 105, 0.65);
+}
+
+/* C: Executive Warm Amber Gold */
+.tbs-opt-2 {
+  background: linear-gradient(135deg, #fffdf5 0%, #fef3d4 100%);
+  border-color: #fcd34d;
+  box-shadow: 0 3px 0 #f59e0b, 0 10px 20px -10px rgba(217, 119, 6, 0.22);
+}
+.tbs-opt-2:hover:not(:disabled) {
+  background: linear-gradient(135deg, #fffbeb 0%, #fde68a 100%);
+  border-color: #d97706;
+}
+.tbs-opt-2 .tbs-opt-key {
+  background: linear-gradient(135deg, #d97706, #b45309);
+  color: #fff;
+  box-shadow: 0 3px 0 #78350f, 0 6px 12px -4px rgba(217, 119, 6, 0.45);
+}
+[data-display-mode="dark"] .tbs-opt-2 {
+  background: linear-gradient(135deg, rgba(120, 53, 15, 0.38), rgba(180, 83, 9, 0.18));
+  border-color: rgba(251, 191, 36, 0.42);
+  box-shadow: 0 3px 0 rgba(217, 119, 6, 0.65);
+}
+
+/* D: Executive Soft Rose Coral */
+.tbs-opt-3 {
+  background: linear-gradient(135deg, #fff7f8 0%, #ffe6eb 100%);
+  border-color: #fda4af;
+  box-shadow: 0 3px 0 #fb7185, 0 10px 20px -10px rgba(225, 29, 72, 0.2);
+}
+.tbs-opt-3:hover:not(:disabled) {
+  background: linear-gradient(135deg, #fff1f2 0%, #fecdd3 100%);
+  border-color: #e11d48;
+}
+.tbs-opt-3 .tbs-opt-key {
+  background: linear-gradient(135deg, #e11d48, #be123c);
+  color: #fff;
+  box-shadow: 0 3px 0 #881337, 0 6px 12px -4px rgba(225, 29, 72, 0.45);
+}
+[data-display-mode="dark"] .tbs-opt-3 {
+  background: linear-gradient(135deg, rgba(136, 19, 55, 0.38), rgba(190, 18, 60, 0.18));
+  border-color: rgba(251, 113, 133, 0.42);
+  box-shadow: 0 3px 0 rgba(225, 29, 72, 0.65);
+}
+
+/* Part II True / False Statement Cards */
+.tbs-tf-card {
+  position: relative;
+  background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%);
+  border: 1.5px solid #cbd5e1;
+  border-left-width: 4px;
+  border-left-color: #6366f1;
+  box-shadow: 0 8px 18px -12px rgba(30, 41, 59, 0.16);
+  transition: transform 0.18s var(--spring), border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.tbs-tf-card:hover {
+  border-color: #818cf8;
+  box-shadow: 0 12px 24px -12px rgba(79, 70, 229, 0.22);
+}
+[data-display-mode="dark"] .tbs-tf-card {
+  background: linear-gradient(135deg, rgba(20, 30, 54, 0.92), rgba(15, 23, 42, 0.85));
+  border-color: rgba(100, 116, 139, 0.42);
+  border-left-color: #818cf8;
+}
+
+/* =========================================================================
+   ARCADE GAME CARD WITH LUMINOUS GRADIENT RING
+   ========================================================================= */
+.tbs-arcade-card {
+  position: relative;
+  border-radius: 1.4rem;
+  background: var(--surface-card-strong);
+  border: 1.5px solid var(--surface-border);
+  box-shadow: var(--surface-shadow);
+  transition: transform 0.32s var(--spring), box-shadow 0.32s var(--spring), border-color 0.25s ease;
+}
+.tbs-arcade-card:hover {
+  transform: translateY(-7px) scale(1.012);
+  box-shadow: 0 24px 48px -18px rgba(79, 70, 229, 0.34), 0 8px 18px -6px rgba(15, 23, 42, 0.12);
+}
+
+/* Streak Flame Pulse */
+@keyframes tbsFlame {
+  0% { transform: scale(1); filter: brightness(1); }
+  100% { transform: scale(1.07); filter: brightness(1.14) drop-shadow(0 0 8px rgba(249, 115, 22, 0.65)); }
+}
+.tbs-streak-hot {
+  animation: tbsFlame 1.1s ease-in-out infinite alternate;
+}
+
+/* =========================================================================
+   INTERACTIVE 2D/3D FIGURE CONTAINER
+   ========================================================================= */
+.tbs-fig-wrap {
+  position: relative;
+  border-radius: 1.15rem;
+  border: 1px solid var(--surface-border);
+  background: var(--surface-card-strong);
+  padding: 0.75rem;
+  margin: 0.75rem auto;
+  max-width: 100%;
+  overflow: hidden;
+  box-shadow: 0 10px 26px -14px rgba(15, 23, 42, 0.16);
+}
+.tbs-fig-canvas-box {
+  position: relative;
+  width: 100%;
+  user-select: none;
+  touch-action: none;
+}
+.tbs-fig-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.tbs-fig-lbl {
+  position: absolute;
+  font-size: 13.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  line-height: 1.1;
+  text-shadow:
+    0 0 4px rgba(255, 255, 255, 0.98),
+    0 0 2px rgba(255, 255, 255, 0.98);
+}
+.tbs-fig-lbl .katex {
+  font-size: 1em;
+}
+[data-display-mode="dark"] .tbs-fig-lbl {
+  text-shadow:
+    0 0 5px rgba(15, 23, 42, 0.98),
+    0 0 2px rgba(15, 23, 42, 0.98);
+}
+
+/* LaTeX tabular & Math Prose */
+.tbs-math-content table.tbs-latex-table {
+  width: auto;
+  margin: 0.75rem auto;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.tbs-math-content table.tbs-latex-table th,
+.tbs-math-content table.tbs-latex-table td {
+  border: 1px solid #94a3b8;
+  padding: 0.4rem 0.75rem;
+  text-align: center;
+}
+.tbs-math-content mark.tbs-hl {
+  background: linear-gradient(120deg, #fef08a 0%, #fde047 100%);
+  color: #0f172a;
+  padding: 0 5px;
+  border-radius: 5px;
+}
+.tbs-math-content > svg,
+.tbs-math-content > div > svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0.5rem auto;
+}
+.tbs-math-content .katex svg {
+  max-width: none;
+  height: inherit;
+  margin: 0;
+}
+
+/* =========================================================================
+ * KHOGAME STUDIO GRAPHICS & STAGE ANIMATIONS
+ * ========================================================================= */
+@keyframes tbs-tug-lean {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-2px) rotate(-2.5deg); }
+}
+@keyframes tbs-tug-lean-mirror {
+  0%, 100% { transform: scaleX(-1) translateY(0) rotate(0deg); }
+  50% { transform: scaleX(-1) translateY(-2px) rotate(-2.5deg); }
+}
+@keyframes tbs-water-bob {
+  0%, 100% { transform: translateY(-50%) rotate(-1.5deg); }
+  50% { transform: translateY(calc(-50% - 3px)) rotate(1.5deg); }
+}
+@keyframes tbs-hop-race {
+  0%, 100% { transform: translateY(-50%) scaleY(1); }
+  45% { transform: translateY(calc(-50% - 6px)) scaleY(1.04); }
+  90% { transform: translateY(-48%) scaleY(0.95); }
+}
+@keyframes tbs-balloon-float {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+@keyframes tbs-zombie-shuffle {
+  0%, 100% { transform: scaleX(-1) translateY(0px) rotate(-1deg); }
+  50% { transform: scaleX(-1) translateY(-3px) rotate(2deg); }
+}
+@keyframes tbs-water-flow {
+  0% { background-position: 0 0; }
+  100% { background-position: 64px 0; }
+}
+@keyframes tbs-ribbon-wave {
+  0%, 100% { transform: skewX(-6deg) scaleY(1); }
+  50% { transform: skewX(8deg) scaleY(1.06); }
+}
+
+.tbs-anim-tug-left { animation: tbs-tug-lean 1.1s ease-in-out infinite; }
+.tbs-anim-tug-right { animation: tbs-tug-lean-mirror 1.1s ease-in-out infinite 0.18s; }
+.tbs-anim-water-bob { animation: tbs-water-bob 1.6s ease-in-out infinite; }
+.tbs-anim-hop { animation: tbs-hop-race 0.9s ease-in-out infinite; }
+.tbs-anim-balloon { animation: tbs-balloon-float 2.6s ease-in-out infinite; }
+.tbs-anim-zombie { animation: tbs-zombie-shuffle 1.2s ease-in-out infinite; }
+.tbs-anim-ribbon { animation: tbs-ribbon-wave 0.9s ease-in-out infinite; }
+
+.tbs-checkered-finish {
+  background-image:
+    linear-gradient(45deg, #0f172a 25%, transparent 25%),
+    linear-gradient(-45deg, #0f172a 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #0f172a 75%),
+    linear-gradient(-45deg, transparent 75%, #0f172a 75%);
+  background-size: 10px 10px;
+  background-position: 0 0, 0 5px, 5px -5px, -5px 0;
+  background-color: #ffffff;
+}
+
+.tbs-turf-stripes {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.09) 0px,
+    rgba(255, 255, 255, 0.09) 36px,
+    transparent 36px,
+    transparent 72px
+  );
+}
+
+.tbs-water-waves {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.16) 0px,
+    rgba(255, 255, 255, 0.16) 8px,
+    transparent 8px,
+    transparent 24px
+  );
+  background-size: 64px 64px;
+  animation: tbs-water-flow 3.2s linear infinite;
+}
+
+/* Print A4 Clean Rules */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 15mm 15mm 15mm 20mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  .print-monochrome,
+  .print-monochrome * {
+    color: #000000 !important;
+    border-color: #000000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}
+
+/* =========================================================================
+ * MASTER PORTAL (index.html) VISUAL TOKENS & ANIMATIONS
+ * ========================================================================= */
+.math-grid-bg {
+  background-color: var(--page-bg);
+  background-image:
+    linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.themed-header {
+  border-color: var(--header-border);
+}
+
+.hero-scrim {
+  background: linear-gradient(
+    102deg,
+    var(--hero-s1) 0%,
+    var(--hero-s2) 38%,
+    var(--hero-s3) 64%,
+    var(--hero-s4) 84%,
+    var(--hero-s4) 100%
+  );
+}
+
+@media (max-width: 1023px) {
+  .hero-scrim {
+    background: linear-gradient(
+      180deg,
+      var(--hero-s2) 0%,
+      var(--hero-s1) 58%,
+      var(--hero-s1) 100%
+    );
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.portal-card {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.portal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -12px rgba(11, 30, 68, 0.14), 0 6px 14px -6px rgba(37, 99, 235, 0.1);
+}
+
+.modal-backdrop {
+  background: rgba(7, 20, 46, 0.62);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}

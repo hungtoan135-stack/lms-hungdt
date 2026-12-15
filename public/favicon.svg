@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="face" cx="30%" cy="22%" r="82%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#0284c7"/>
+      <stop offset="75%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="30%" stop-color="#fbbf24"/>
+      <stop offset="65%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="15%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="15" width="104" height="100" rx="28" fill="url(#base)"/>
+  <rect x="8" y="7" width="104" height="100" rx="28" fill="url(#gold)"/>
+  <rect x="14" y="13" width="92" height="88" rx="22" fill="url(#face)"/>
+  <path d="M 35 14 H 85 C 97 14 105 22 105 34 V 46 C 82 57 38 57 15 46 V 34 C 15 22 23 14 35 14 Z" fill="url(#gloss)"/>
+  <g font-family="'Be Vietnam Pro','Montserrat',Arial,sans-serif" font-weight="900" font-size="37" text-anchor="middle" letter-spacing="-1.2">
+    <text x="61.5" y="75.5" fill="#020617" opacity="0.65">ĐTH</text>
+    <text x="60" y="73.5" fill="#78350f">ĐTH</text>
+    <text x="60" y="71" fill="#b45309">ĐTH</text>
+    <text x="60" y="68" fill="url(#txt)" stroke="#fffbeb" stroke-width="0.6" paint-order="stroke">ĐTH</text>
+  </g>
+  <rect x="34" y="81" width="52" height="3.5" rx="1.75" fill="url(#gold)"/>
+</svg>
